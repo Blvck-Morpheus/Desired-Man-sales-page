@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 
 const PIXEL_ID = '1421327899890186';
 const NESTUGE_URL = 'https://nestuge.com/desiredman';
+const WHATSAPP_URL = '';
 const PRICE = '\u20A65,850';
 const REF_PRICE = '\u20A611,700';
 const BOOK_TITLE = 'DESIRED MAN';
@@ -267,7 +268,7 @@ export default function Guide() {
         {pixelScript}
       </Script>
 
-      <div className="sp-brand">Desired Man</div>
+      <a href="/" className="sp-brand" style={{ textDecoration: 'none' }}>Desired Man</a>
 
       <div className="sp-alertbar">
         <span className="sp-alert-dot" aria-hidden="true"></span>
@@ -1255,6 +1256,21 @@ export default function Guide() {
             Get Desired Man
           </a>
         </div>
+      )}
+
+      {WHATSAPP_URL && (
+        <a
+          href={WHATSAPP_URL}
+          className="sp-whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat with us on WhatsApp"
+          onClick={() => trackCheckout('WhatsAppClick')}
+        >
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true">
+            <path d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.3.6 4.6 1.8 6.6L2.7 29.3l7-1.8c1.9 1 4 1.6 6.3 1.6 7.3 0 13.2-5.9 13.2-13.2S23.3 2.7 16 2.7zm0 24c-2 0-4-.5-5.7-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4c-1.1-1.8-1.7-3.8-1.7-5.9C4.8 9.9 9.8 4.9 16 4.9s11 5 11 11-4.9 12.1-11 12.1zm6.1-8.3c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.7.2s-.8 1.1-1 1.3c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.6-.5-.5-.7-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2 .1.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/>
+          </svg>
+        </a>
       )}
     </div>
   );
