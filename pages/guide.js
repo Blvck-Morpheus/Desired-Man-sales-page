@@ -3,7 +3,7 @@ import Script from 'next/script';
 import { useEffect, useRef, useState } from 'react';
 
 const PIXEL_ID = '1421327899890186';
-const NESTUGE_URL = 'https://nestuge.com/zk1zt9u8d';
+const NESTUGE_URL = 'https://nestuge.com/desiredman';
 const PRICE = '\u20A65,850';
 const REF_PRICE = '\u20A611,700';
 const BOOK_TITLE = 'DESIRED MAN';

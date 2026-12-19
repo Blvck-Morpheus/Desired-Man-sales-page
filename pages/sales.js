@@ -3,7 +3,7 @@ import Script from 'next/script';
 import { useEffect, useRef, useState } from 'react';
 
 const PIXEL_ID = '1421327899890186';
-const NESTUGE_URL = 'https://nestuge.com/zk1zt9u8d';
+const NESTUGE_URL = 'https://nestuge.com/desiredman';
 
 const pixelScript = `!function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
