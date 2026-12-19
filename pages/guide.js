@@ -5,8 +5,8 @@ import { useEffect, useRef, useState } from 'react';
 const PIXEL_ID = '1421327899890186';
 const NESTUGE_URL = 'https://nestuge.com/desiredman';
 const WHATSAPP_URL = 'https://wa.me/2349162379782?text=' + encodeURIComponent('Hi, I just read the Desired Man page and I have a question');
-const PRICE = '\u20A65,850';
-const REF_PRICE = '\u20A611,700';
+const PRICE = '\u20A66,999';
+const REF_PRICE = '\u20A616,999';
 const BOOK_TITLE = 'DESIRED MAN';
 const HEADLINE = '7 DEADLY REASONS WHY MEN LOSE HEAVILY WITH WOMEN, AND HOW TO BECOME THE MAN SHE DOESN\u2019T WANT TO LOSE.';
 const PROMISE = 'Uncover what you\u2019ve been missing about women, attraction and the kind of man who gets more affection, respect and consideration without constantly having to prove his worth, overgive or sacrifice himself to keep her interested.';
@@ -15,7 +15,7 @@ const PRODUCT = {
   content_ids: ['ebook-desired-man'],
   content_name: 'DESIRED MAN — How To Become The Man Who Gets More Out Of Her While Doing Less',
   content_type: 'product',
-  value: 5850,
+  value: 6999,
   currency: 'NGN'
 };
 
@@ -1070,7 +1070,8 @@ export default function Guide() {
             <s className="sp-was">Regular price: {REF_PRICE}</s>
           </p>
           <p className="sp-price sp-price-big" style={{ marginTop: 0 }}>{PRICE}</p>
-          <p className="sp-save">YOU SAVE 50%</p>
+          <p className="sp-save">XMAS BONUS &middot; YOU SAVE &#8358;10,000</p>
+          <p className="sp-xmas-note">A compliment of the season, from a brother to another brother.</p>
 
           <div className="sp-vtable">
             <div className="sp-vtable-head">
@@ -1102,7 +1103,7 @@ export default function Guide() {
           <p className="sp-p sp-strong" style={{ textAlign: 'center' }}>One payment. Instant access. No subscription.</p>
 
           <div className="sp-cta-row">
-            <Cta label={`GET DESIRED MAN FOR \u20A65,850`} />
+            <Cta label={`GET DESIRED MAN FOR \u20A66,999`} />
           </div>
           <p className="sp-reassurance">PDF eBook &middot; Instant download &middot; Secure checkout</p>
           <TrustRow />
@@ -1200,7 +1201,7 @@ export default function Guide() {
             Challenge.
           </p>
           <div className="sp-cta-row">
-            <Cta label={`GET YOUR COPY NOW \u00B7 \u20A65,850`} />
+            <Cta label={`GET YOUR COPY NOW \u00B7 \u20A66,999`} />
           </div>
           <p className="sp-reassurance">PDF eBook &middot; Instant access &middot; Secure checkout</p>
           <TrustRow />

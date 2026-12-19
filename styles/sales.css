@@ -1307,3 +1307,14 @@ body:has(.sp-page) {
     animation: none;
   }
 }
+
+/* Xmas bonus note */
+
+.sp-xmas-note {
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--sp-gold);
+  margin: -14px auto 26px;
+  text-align: center;
+  max-width: 46ch;
+}
