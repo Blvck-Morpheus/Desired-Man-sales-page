@@ -3,6 +3,7 @@ import Script from 'next/script';
 import { useEffect, useRef, useState } from 'react';
 
 const PIXEL_ID = '1421327899890186';
+const NESTUGE_URL = 'https://nestuge.com/zk1zt9u8d';
 
 const pixelScript = `!function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -150,7 +151,7 @@ export default function Sales() {
           <p className="cta-title">👇 PRIVATE MASTERCLASS GATES: UNLOCKED</p>
           <div className="cta-divider">============================================</div>
           <a
-            href={nestugeUrl || '#'}
+            href={nestugeUrl || NESTUGE_URL}
             className="btn btn-sales"
             onClick={handleCheckoutClick}
           >

@@ -13,3 +13,5 @@ out
 .env
 .env.local
 .env*.local
+.open-next/
+du.exe.stackdump

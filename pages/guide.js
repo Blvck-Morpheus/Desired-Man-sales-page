@@ -3,11 +3,16 @@ import Script from 'next/script';
 import { useEffect, useRef, useState } from 'react';
 
 const PIXEL_ID = '1421327899890186';
-const CTA_LABEL = 'GET THE EBOOK · ₦5,850';
+const NESTUGE_URL = 'https://nestuge.com/zk1zt9u8d';
+const PRICE = '\u20A65,850';
+const REF_PRICE = '\u20A611,700';
+const BOOK_TITLE = 'DESIRED MAN';
+const HEADLINE = '7 DEADLY REASONS WHY MEN LOSE HEAVILY WITH WOMEN, AND HOW TO BECOME THE MAN SHE DOESN\u2019T WANT TO LOSE.';
+const PROMISE = 'Uncover what you\u2019ve been missing about women, attraction and the kind of man who gets more affection, respect and consideration without constantly having to prove his worth, overgive or sacrifice himself to keep her interested.';
 
 const PRODUCT = {
   content_ids: ['ebook-desired-man'],
-  content_name: 'How to Become the Man Who Gets More From Women While Sacrificing Less',
+  content_name: 'DESIRED MAN — How To Become The Man Who Gets More Out Of Her While Doing Less',
   content_type: 'product',
   value: 5850,
   currency: 'NGN'
@@ -19,298 +24,147 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window,document,'script',
+s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','${PIXEL_ID}');
-fbq('track','PageView');`;
+fbq('init', '${PIXEL_ID}');
+fbq('track', 'PageView');`;
 
-function PenFlourish() {
-  return (
-    <svg className="lesson-flourish" viewBox="0 0 220 26" fill="none" aria-hidden="true">
-      <path
-        d="M6 15 C60 6 150 22 196 11"
-        stroke="#b33a32"
-        strokeWidth="2.5"
-        strokeLinecap="round"
-      />
-      <path d="M196 11 l14 -6 M196 11 l13 7" stroke="#b33a32" strokeWidth="2.5" strokeLinecap="round" />
-      <circle cx="30" cy="13" r="2.5" fill="#b33a32" opacity="0.7" />
-    </svg>
-  );
-}
+const HERO_IMG = '/Desired%20Man%20Luxury%20Book%20Mockup.png';
+const INTRO_IMG = '/Desired%20Man_%20Luxury%20Relationship%20Guide%20Mockup.png';
+const OFFER_IMG = '/Desired%20Man%20Book%20and%20Tablet%20Mockup.png';
 
-const INK = '#171717';
-
-function ManAnxious() {
-  return (
-    <svg className="lesson-sketch" viewBox="0 0 120 175" fill="none" aria-hidden="true">
-      <circle cx="60" cy="40" r="17" stroke={INK} strokeWidth="3" />
-      <path d="M44 36 l9 -4 M67 32 l9 4" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <circle cx="54" cy="39" r="1.8" fill={INK} />
-      <circle cx="66" cy="39" r="1.8" fill={INK} />
-      <path d="M53 50 q3 -3 6 0 q3 3 6 0" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M81 30 q6 8 0 11 q-6 -3 0 -11 Z" fill="#1f3a6b" opacity="0.75" />
-      <path d="M56 57 L56 64 M64 57 L64 64" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M41 79 Q60 71 79 79 L85 133 Q60 142 35 133 Z" stroke={INK} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M51 70 L60 98 L69 70" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M56.5 72 L60 82 L63.5 72 L60 76 Z" fill="#b33a32" stroke="#b33a32" strokeWidth="1.5" />
-      <path d="M41 83 Q32 95 37 104 M79 83 Q88 99 84 117" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M50 138 L48 160 M70 138 L72 160" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M42 160 h13 M65 160 h13" stroke={INK} strokeWidth="3.5" strokeLinecap="round" />
-      <rect x="88" y="112" width="21" height="16" rx="2" stroke={INK} strokeWidth="2.5" />
-    </svg>
-  );
-}
-
-function ManCalm() {
-  return (
-    <svg className="lesson-sketch" viewBox="0 0 120 175" fill="none" aria-hidden="true">
-      <circle cx="60" cy="35" r="17" stroke={INK} strokeWidth="3" />
-      <path d="M44 31 Q46 17 60 17 Q74 17 76 31" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M49 33 h8 M63 31 q5 -3 9 1" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <circle cx="54" cy="36" r="1.8" fill={INK} />
-      <circle cx="66" cy="36" r="1.8" fill={INK} />
-      <path d="M55 46 q6 3 11 -1" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M56 53 L56 61 M64 53 L64 61" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M37 68 Q60 57 83 68 L89 130 Q60 139 31 130 Z" stroke={INK} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M51 66 L60 96 L69 66" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M56.5 68 L60 78 L63.5 68 L60 72 Z" fill="#2e7d32" stroke="#2e7d32" strokeWidth="1.5" />
-      <path d="M39 86 L79 99 M81 85 L41 98" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M49 134 L47 160 M71 134 L73 160" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M41 160 h13 M66 160 h13" stroke={INK} strokeWidth="3.5" strokeLinecap="round" />
-      <rect x="90" y="108" width="22" height="17" rx="2" stroke={INK} strokeWidth="2.5" />
-      <path d="M97 108 v-4 h8 v4" stroke={INK} strokeWidth="2.5" />
-    </svg>
-  );
-}
-
-function ManNerd() {
-  return (
-    <svg className="lesson-sketch" viewBox="0 0 120 175" fill="none" aria-hidden="true">
-      <circle cx="60" cy="41" r="16" stroke={INK} strokeWidth="3" />
-      <path d="M45 37 Q47 24 60 24 Q73 24 75 37" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <g stroke={INK} strokeWidth="2.5" fill="none">
-        <circle cx="55" cy="38" r="6" />
-        <circle cx="67" cy="38" r="6" />
-        <path d="M61 38 h-2 M49 37 l-7 -2 M73 37 l7 -2" />
-      </g>
-      <path d="M50 35 h8 M62 35 h8" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M55 49 h10" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M56 59 L56 66 M64 59 L64 66" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M42 82 Q60 75 78 82 L84 132 Q60 140 36 132 Z" stroke={INK} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M52 72 L60 98 L68 72" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M57 74 L60 82 L63 74 L60 77 Z" fill="#777777" stroke="#777777" strokeWidth="1.5" />
-      <path d="M42 88 Q32 102 37 116 M78 88 Q88 102 83 116" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M50 136 L48 158 M70 136 L72 158" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M43 158 h12 M66 158 h12" stroke={INK} strokeWidth="3.5" strokeLinecap="round" />
-      <rect x="30" y="104" width="18" height="13" rx="1.5" stroke={INK} strokeWidth="2.2" transform="rotate(-8 39 110)" />
-    </svg>
-  );
-}
-
-function NeckInHands() {
-  return (
-    <svg className="lesson-sketch" viewBox="0 0 120 160" fill="none" aria-hidden="true">
-      {/* shoulders bust */}
-      <path d="M26 158 Q32 100 60 95 Q88 100 94 158" stroke={INK} strokeWidth="3" strokeLinejoin="round" />
-      {/* neck */}
-      <path d="M54 78 L54 94 M66 78 L66 94" stroke={INK} strokeWidth="3.5" strokeLinecap="round" />
-      {/* head - strained */}
-      <circle cx="60" cy="54" r="19" stroke={INK} strokeWidth="3" />
-      <path d="M41 48 l8 5 M71 48 l-8 5" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <circle cx="50" cy="55" r="2" fill={INK} />
-      <circle cx="70" cy="55" r="2" fill={INK} />
-      <circle cx="60" cy="66" r="3" stroke={INK} strokeWidth="2.5" />
-      <path d="M50 78 q10 -4 20 0" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      {/* hands gripping the neck - red ink */}
-      <g stroke="#b33a32" strokeWidth="3" strokeLinecap="round" fill="none">
-        <ellipse cx="42" cy="92" rx="10" ry="14" transform="rotate(-18 42 92)" />
-        <ellipse cx="78" cy="92" rx="10" ry="14" transform="rotate(18 78 92)" />
-        <path d="M36 86 l-4 -5 M38 92 l-5 -2 M40 98 l-4 4" />
-        <path d="M84 86 l4 -5 M82 92 l5 -2 M80 98 l4 4" />
-      </g>
-      {/* strain marks */}
-      <path d="M30 60 l-6 -4 M30 72 l-7 0 M90 60 l6 -4 M90 72 l7 0" stroke={INK} strokeWidth="2" strokeLinecap="round" opacity="0.5" />
-    </svg>
-  );
-}
-
-function WomanObserving() {
-  return (
-    <svg className="lesson-sketch" viewBox="0 0 120 175" fill="none" aria-hidden="true">
-      <path d="M38 44 Q34 12 60 12 Q86 12 82 44 Q88 58 80 66 Q74 50 60 48 Q46 50 40 66 Q32 58 38 44 Z" stroke={INK} strokeWidth="3" strokeLinejoin="round" />
-      <circle cx="60" cy="38" r="16" stroke={INK} strokeWidth="3" />
-      <circle cx="55" cy="37" r="1.8" fill={INK} />
-      <circle cx="66" cy="37" r="1.8" fill={INK} />
-      <path d="M50 31 q5 -4 9 -1 M62 29 q5 -3 9 1" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M56 47 h8" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M56 53 L56 59 M64 53 L64 59" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M40 64 Q60 57 80 64 L86 118 Q60 127 34 118 Z" stroke={INK} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M52 64 Q60 72 68 64" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M42 86 Q58 100 76 90 M78 88 Q60 102 44 92" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M50 122 L48 158 M70 122 L72 158" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M42 160 h12 M66 160 h12" stroke={INK} strokeWidth="3.5" strokeLinecap="round" />
-      <path d="M48 86 Q60 94 72 86" stroke="#2e7d32" strokeWidth="2.5" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-function CoinDrain() {
-  return (
-    <svg className="lesson-sketch" viewBox="0 0 140 120" fill="none" aria-hidden="true">
-      {/* tilted bucket pouring */}
-      <g transform="rotate(-24 40 62)">
-        <path d="M18 48 L52 48 L47 84 L23 84 Z" stroke={INK} strokeWidth="3" strokeLinejoin="round" />
-        <path d="M18 48 Q35 30 52 48" stroke={INK} strokeWidth="3" />
-      </g>
-      {/* stream of coins */}
-      <path d="M58 66 Q78 74 96 88" stroke={INK} strokeWidth="2" strokeDasharray="4 5" strokeLinecap="round" />
-      <circle cx="66" cy="70" r="4" stroke="#2e7d32" strokeWidth="2.2" />
-      <circle cx="82" cy="80" r="4" stroke="#2e7d32" strokeWidth="2.2" />
-      <circle cx="96" cy="90" r="4" stroke="#2e7d32" strokeWidth="2.2" />
-      {/* floor + drain */}
-      <path d="M8 108 h124" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <rect x="98" y="96" width="34" height="12" rx="2" stroke={INK} strokeWidth="2.5" />
-      <path d="M106 96 v12 M114 96 v12 M122 96 v12" stroke={INK} strokeWidth="2" />
-      {/* coins already lost */}
-      <circle cx="60" cy="100" r="3.5" stroke="#2e7d32" strokeWidth="2" opacity="0.6" />
-      <circle cx="74" cy="104" r="3.5" stroke="#2e7d32" strokeWidth="2" opacity="0.45" />
-    </svg>
-  );
-}
-
-function GivingPair() {
-  return (
-    <svg className="lesson-sketch lesson-sketch-lg" viewBox="0 0 200 160" fill="none" aria-hidden="true">
-      {/* heart between them */}
-      <path d="M100 62 c-9 -11 -24 -5 -18 9 c4 8 18 15 18 15 c0 0 14 -7 18 -15 c6 -14 -9 -20 -18 -9 Z" fill="#b33a32" opacity="0.9" />
-      {/* left man bust */}
-      <circle cx="52" cy="52" r="17" stroke={INK} strokeWidth="3" />
-      <path d="M36 48 Q38 35 52 35 Q66 35 68 48" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <circle cx="47" cy="51" r="1.7" fill={INK} />
-      <circle cx="58" cy="51" r="1.7" fill={INK} />
-      <path d="M49 59 q3 3 6 0" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
-      <path d="M70 66 Q86 60 96 66" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M28 120 Q34 86 52 82 Q70 86 74 120" stroke={INK} strokeWidth="3" strokeLinejoin="round" />
-      {/* right woman bust */}
-      <circle cx="148" cy="52" r="16" stroke={INK} strokeWidth="3" />
-      <path d="M132 46 Q134 28 148 28 Q162 28 164 46 Q168 56 162 62 Q156 50 148 49 Q140 50 134 62 Q128 56 132 46 Z" stroke={INK} strokeWidth="3" strokeLinejoin="round" />
-      <circle cx="143" cy="50" r="1.7" fill={INK} />
-      <circle cx="153" cy="50" r="1.7" fill={INK} />
-      <path d="M145 58 q3 3 6 0" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
-      <path d="M104 66 Q118 60 128 66" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      <path d="M126 120 Q132 86 148 82 Q166 86 170 120" stroke={INK} strokeWidth="3" strokeLinejoin="round" />
-    </svg>
-  );
-}
-
-function AdmissionTurnstile() {
-  return (
-    <svg className="lesson-sketch" viewBox="0 0 140 125" fill="none" aria-hidden="true">
-      {/* base */}
-      <rect x="18" y="108" width="104" height="9" rx="2" stroke={INK} strokeWidth="3" />
-      {/* post */}
-      <rect x="63" y="38" width="11" height="70" rx="2" stroke={INK} strokeWidth="3" />
-      {/* rotating arm */}
-      <path d="M68 46 L118 62" stroke={INK} strokeWidth="4" strokeLinecap="round" />
-      <rect x="112" y="56" width="10" height="14" rx="2" stroke={INK} strokeWidth="2.5" transform="rotate(14 117 63)" />
-      {/* coin slot */}
-      <rect x="66" y="60" width="5" height="9" rx="1" stroke={INK} strokeWidth="2" />
-      {/* coin above slot */}
-      <circle cx="68" cy="50" r="4" stroke="#2e7d32" strokeWidth="2.2" />
-      {/* path arrow */}
-      <path d="M14 92 h100" stroke={INK} strokeWidth="2" strokeDasharray="5 6" strokeLinecap="round" />
-      <path d="M112 88 l8 4 -8 4" stroke={INK} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-      {/* red X over slot - rejected */}
-      <path d="M60 44 l16 12 M76 44 l-16 12" stroke="#b33a32" strokeWidth="2.5" strokeLinecap="round" opacity="0.85" />
-    </svg>
-  );
-}
-
-const CHAPTERS = [
+const REASONS = [
   {
-    num: '1',
-    title: 'THE BAD DEAL',
-    body: 'Why being a good, responsible man and making sacrifices doesn\u2019t automatically produce the affection, respect and appreciation you expect. And why giving more is not always the answer.',
+    title: 'YOU HAVE NO LIFE OR PURPOSE OUTSIDE THE RELATIONSHIP.',
+    paras: [
+      'When a woman becomes the centre of your existence, it\u2019s easy to begin organising your entire life around her.',
+      'Your priorities become secondary. Your goals get postponed. Your personal development takes a back seat.',
+      'Before long, your happiness and sense of direction become heavily dependent on how things are going with her.',
+      'You begin to sacrifice parts of yourself just to keep the relationship comfortable.',
+      'And the more you abandon your own life, the more difficult it becomes to maintain a healthy sense of independence.'
+    ]
   },
   {
-    num: '2',
-    title: 'THE MISSING PIECE',
-    body: 'What makes a man desirable beyond the usual conversation about looks, money and status. Understand the internal qualities that influence how you carry yourself and how people experience you.',
+    title: 'YOU DON\u2019T UNDERSTAND WOMEN, ATTRACTION AND WHAT YOU\u2019RE ACTUALLY GETTING INTO.',
+    paras: [
+      'You may know how to impress a woman without knowing how to assess whether she\u2019s right for you.',
+      'You may be so focused on winning her affection that you overlook her character, values, intentions and behaviour.',
+      'You don\u2019t pay enough attention to consistency, compatibility or the way she treats people.',
+      'You assume that because she\u2019s beautiful, affectionate or interested in you, she\u2019s automatically someone worth investing heavily in.',
+      'And sometimes, you discover important things only after you\u2019ve already committed a significant amount of time, money and emotion.'
+    ]
   },
   {
-    num: '3',
-    title: 'THE GOOD DEAL',
-    green: true,
-    body: 'What a healthier relationship should look like. Mutual effort, genuine appreciation, respect, affection and the freedom to give without feeling taken for granted.',
+    title: 'YOUR LOW SELF-ESTEEM MAKES YOU ACCEPT LESS THAN YOU DESERVE.',
+    paras: [
+      'The way you see yourself influences the treatment you\u2019re willing to tolerate.',
+      'If you secretly believe you\u2019re lucky to have a particular woman, you may become afraid to challenge behaviour that makes you uncomfortable.',
+      'You may struggle to express your opinions, communicate your needs or walk away from situations that violate your standards.',
+      'You begin accepting things you would advise another man never to tolerate.',
+      'Not necessarily because you don\u2019t recognise the problem, but because you\u2019re afraid of what might happen if you stand up for yourself.'
+    ]
   },
   {
-    num: '4',
-    title: 'THE SECRET',
-    body: 'An introduction to the private foundation of self-command that changed my own understanding of personal magnetism and how a man relates to his desires.',
+    title: 'YOU CANNOT SAY NO.',
+    paras: [
+      'You agree when you don\u2019t want to agree. You accommodate when you\u2019re uncomfortable. You keep giving even when your resources are stretched.',
+      'You abandon your preferences to avoid disappointing her.',
+      'You may call it being a good man, but generosity without boundaries can gradually become self-abandonment.',
+      'A healthy relationship should leave room for both people to have preferences, boundaries and individual needs.'
+    ]
   },
   {
-    num: '5',
-    title: 'IDENTITY RECALIBRATION',
-    body: 'Why changing your behaviour alone may not be enough. Understand how your self-image influences what you tolerate, how you act and the identity you bring into relationships.',
+    title: 'YOU WANT TO BE LOVED SO BADLY THAT YOU FORGET THE IMPORTANCE OF RESPECT.',
+    paras: [
+      'You become so focused on receiving affection that you overlook the importance of how you\u2019re treated.',
+      'You tolerate disrespect because you don\u2019t want to lose her. You avoid difficult conversations because you\u2019re afraid she might become upset.',
+      'You constantly try to keep her happy, even when it means suppressing your own feelings.',
+      'You begin measuring the success of the relationship by whether she\u2019s pleased with you, rather than whether the relationship is healthy and mutually fulfilling.'
+    ]
   },
   {
-    num: '6',
-    title: 'FROM CUCKED TO DESIRED',
-    green: true,
-    body: 'How to take the ideas beyond reading and begin putting them into practice through a structured path of personal development.',
+    title: 'YOU THINK MONEY AND MATERIAL THINGS ARE ENOUGH.',
+    paras: [
+      'You assume that being financially successful, generous and capable of providing will automatically make you desirable.',
+      'So you keep spending. You buy gifts, pay bills, organise outings and provide comfort.',
+      'And while these things can be meaningful expressions of love, they don\u2019t automatically create romantic or sexual attraction.',
+      'You can be financially valuable to someone\u2019s life without necessarily being the man she genuinely desires.'
+    ]
   },
+  {
+    title: 'YOU DON\u2019T UNDERSTAND THE IMPORTANCE OF BEING DESIRABLE.',
+    paras: [
+      'You spend so much time thinking about what you can do for a woman that you overlook the importance of the man you are in her presence.',
+      'You focus on your money, appearance, achievements and what you can offer.',
+      'But you pay very little attention to the internal qualities that influence how you carry yourself.',
+      'Your confidence. Your certainty. Your identity. Your ability to express yourself without constantly seeking approval. Your comfort with who you are.',
+      'And until you begin to understand this dimension of attraction, you may continue trying to improve your position through external investment alone.'
+    ]
+  }
 ];
 
-const FOR_WHO = [
-  'You are tired of feeling like you have to do more to receive basic respect.',
-  'You want to be genuinely desired, not merely appreciated for what you provide.',
-  'You sometimes question whether the sacrifices involved in relationships are worth it.',
-  'You want to become more confident, composed and self-possessed around women.',
-  'You want to love and commit without losing your identity.',
-  'You want to understand attraction and relationships from a different perspective.',
+const DISCOVER = [
+  'Why doing more for a woman doesn\u2019t automatically make her desire you more.',
+  'The difference between being appreciated for what you provide and being genuinely desired for who you are.',
+  'Why men sometimes become excessively invested in women and relationships.',
+  'How your self-perception influences your confidence, decisions and the treatment you\u2019re willing to accept.',
+  'What it means to become FULL OF YOURSELF without becoming arrogant or conceited.',
+  'The unusual practice at the heart of this philosophy and how to put it into practice.',
+  'How to develop greater self-command, certainty and comfort in your own skin.',
+  'How to approach women without making their approval the measure of your worth.'
 ];
 
-const FAQS = [
+const IMAGINE = [
+  'Become more comfortable around women, even exceptionally attractive women, without feeling intimidated or putting them on a pedestal.',
+  'Stop overthinking every interaction, worrying about what to say, how to behave or whether you\u2019re impressing her.',
+  'Carry yourself with greater certainty, knowing who you are, what you want and what you\u2019re willing to accept.',
+  'Become more decisive, bold and expressive, comfortable making decisions and standing by your convictions.',
+  'Stop depending on female validation to feel worthy, confident or masculine.',
+  'Express your sexual interest without desperation or pressure.',
+  'Enjoy the ease of a man who is comfortable in his own skin rather than constantly trying to perform confidence.'
+];
+
+const FAQ = [
   {
-    q: 'Is this book only for single men?',
-    a: 'No. The principles are relevant to men who are dating, considering marriage or already in relationships. The central focus is how you approach yourself and your relationships.',
+    q: 'Is this book only for men who are struggling with women?',
+    a: 'No. It\u2019s for men who want to understand attraction better, become more comfortable with themselves and develop the qualities that support healthier, more reciprocal relationships. You don\u2019t have to be struggling to benefit from learning a different approach.'
   },
   {
-    q: 'Is this another book about pickup lines and manipulation?',
-    a: 'No. The focus is personal development, attraction, self-command and relationship dynamics. It is not about tricking women or pretending to be someone you\u2019re not.',
+    q: 'Do I need to be rich or exceptionally good-looking?',
+    a: 'No. The central teaching is about your internal position and how you carry yourself. Improving your finances and appearance can still be worthwhile, but those things aren\u2019t substitutes for self-assurance and identity.'
   },
   {
-    q: 'Will reading this guarantee that women will desire me?',
-    a: 'No book can guarantee another person\u2019s feelings or behaviour. This book offers a framework for understanding desirability and developing yourself. What you do with the ideas matters.',
+    q: 'Is this another book about acting like you don\u2019t care?',
+    a: 'No. Pretending not to care is not the same as genuinely being comfortable with yourself. The objective isn\u2019t to become cold, rude or emotionally unavailable. It\u2019s to develop a stronger sense of self so you can care about someone without losing yourself.'
   },
   {
-    q: 'Is this a physical book?',
-    a: 'This offer is for the digital ebook. You can access it through the purchase and delivery process on Nestuge.',
+    q: 'Will this guarantee that women will desire me?',
+    a: 'No honest book can guarantee another person\u2019s attraction or behaviour. Women have their own preferences and agency. DESIRED MAN introduces an approach to developing your own confidence, self-assurance and presence, qualities that can support more positive interactions and mutual attraction.'
   },
   {
-    q: 'What is the price?',
-    a: 'The current promotional price is \u20A65,850.',
+    q: 'What if I\u2019ve already read books about confidence?',
+    a: 'Then you probably understand why simply being told to believe in yourself isn\u2019t always enough. This book introduces a different practical approach to the philosophy of being FULL OF YOURSELF.'
   },
   {
-    q: 'How do I get the book?',
-    a: 'Click the button below to proceed to Nestuge. Complete your purchase and follow the access instructions provided there.',
+    q: 'How do I receive the book?',
+    a: 'It\u2019s a digital PDF eBook. You\u2019ll get access after completing your purchase. No physical book will be shipped.'
   },
+  {
+    q: 'Is the 7-Day Challenge a group programme?',
+    a: 'No. It\u2019s self-paced. You work through the challenge individually after getting your book. There\u2019s no fixed cohort start date.'
+  },
+  {
+    q: 'What if I complete the challenge and don\u2019t experience a benefit?',
+    a: 'The 7-Day Put It Into Practice Guarantee covers you. Genuinely complete the challenge and contact us on WhatsApp within seven days of purchase to request a full refund if you don\u2019t experience a tangible personal benefit.'
+  }
 ];
 
 export default function Guide() {
   const [nestugeUrl, setNestugeUrl] = useState('');
   const [showSticky, setShowSticky] = useState(false);
-  const [now, setNow] = useState(null);
   const finalCtaRef = useRef(null);
 
-  const checkoutHref = nestugeUrl || '#';
-
-  useEffect(() => {
-    setNow(new Date());
-    const id = setInterval(() => setNow(new Date()), 1000);
-    return () => clearInterval(id);
-  }, []);
+  const checkoutHref = nestugeUrl || NESTUGE_URL;
 
   useEffect(() => {
     fetch('/api/settings')
@@ -324,7 +178,7 @@ export default function Guide() {
   }, []);
 
   useEffect(() => {
-    const onScroll = () => setShowSticky(window.scrollY > 700);
+    const onScroll = () => setShowSticky(window.scrollY > 600);
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
     return () => window.removeEventListener('scroll', onScroll);
@@ -334,12 +188,12 @@ export default function Guide() {
     const el = finalCtaRef.current;
     if (!el || !('IntersectionObserver' in window)) return;
     const obs = new IntersectionObserver(
-      ([entry]) => setShowSticky(entry.isIntersecting ? false : showSticky),
+      ([entry]) => { if (entry.isIntersecting) setShowSticky(false); },
       { threshold: 0.15 }
     );
     obs.observe(el);
     return () => obs.disconnect();
-  }, [showSticky]);
+  }, []);
 
   useEffect(() => {
     let attempts = 0;
@@ -362,11 +216,11 @@ export default function Guide() {
     }
   }
 
-  function Cta({ label = CTA_LABEL }) {
+  function Cta({ label = 'GET DESIRED MAN NOW' }) {
     return (
       <a
         href={checkoutHref}
-        className="lesson-btn"
+        className="sp-btn"
         onClick={() => trackCheckout('EbookCTAClick')}
       >
         {label}
@@ -374,636 +228,1034 @@ export default function Guide() {
     );
   }
 
+  function TrustRow() {
+    return (
+      <div className="sp-trust">
+        <span>Instant digital access</span>
+        <span>Secure checkout</span>
+        <span>7-day practice guarantee</span>
+      </div>
+    );
+  }
+
   return (
-    <>
+    <div className="sp-page">
       <Head>
-        <title>How to Become the Man Who Gets More From Women While Sacrificing Less | Desired Man</title>
-        <meta
-          name="description"
-          content="A practical guide to understanding desirability, self-command, identity and relationships. The man she genuinely desires, respects and appreciates \u2014 without chasing or overgiving. Promotional price \u20A65,850."
-        />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Caveat:wght@500;600;700&family=Patrick+Hand&display=swap"
-          rel="stylesheet"
-        />
-        <noscript>
-          <img
-            height="1"
-            width="1"
-            style={{ display: 'none' }}
-            src={`https://www.facebook.com/tr?id=${PIXEL_ID}&ev=PageView&noscript=1`}
-          />
-        </noscript>
+        <title>{`${HEADLINE} | Desired Man`}</title>
+        <meta name="description" content={PROMISE} />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="DESIRED MAN — How To Become The Man Who Gets More Out Of Her While Doing Less" />
+        <meta property="og:description" content={PROMISE} />
+        <meta property="og:url" content="https://desiredman.com.ng/guide" />
+        <meta property="og:image" content={`https://desiredman.com.ng${HERO_IMG}`} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="DESIRED MAN — How To Become The Man Who Gets More Out Of Her While Doing Less" />
+        <meta name="twitter:description" content={PROMISE} />
+        <meta name="twitter:image" content={`https://desiredman.com.ng${HERO_IMG}`} />
       </Head>
 
+      <noscript>
+        <img
+          height="1"
+          width="1"
+          style={{ display: 'none' }}
+          src={`https://www.facebook.com/tr?id=${PIXEL_ID}&ev=PageView&noscript=1`}
+          alt=""
+        />
+      </noscript>
       <Script id="meta-pixel-guide" strategy="afterInteractive">
         {pixelScript}
       </Script>
 
-      <header className="lesson-topbar">
-        <div className="lesson-brand">
-          <span className="lesson-brand-name">DESIRED MAN</span>
-        </div>
-        <div className="lesson-datetime">
-          <span className="lesson-date-top">
-            {now ? now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }) : ''}
-          </span>
-          <span className="lesson-time-top">
-            {now ? now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) : ''}
-          </span>
+      <div className="sp-brand">Desired Man</div>
+
+      <div className="sp-alertbar">
+        <span className="sp-alert-dot" aria-hidden="true"></span>
+        Read this before you spend any kobo this Christmas.
+      </div>
+
+      {/* ================= HERO ================= */}
+      <header className="sp-hero">
+        <div className="sp-wrap">
+          <h1 className="sp-h1">
+            <span className="sp-h1-num">7</span> DEADLY REASONS WHY MEN{' '}
+            <span className="sp-h1-red">LOSE HEAVILY</span> WITH{' '}
+            <span className="sp-h1-blue">WOMEN</span>, AND HOW TO BECOME THE{' '}
+            <span className="sp-h1-red">MAN</span> SHE DOESN&rsquo;T WANT TO{' '}
+            <span className="sp-h1-red">LOSE</span>.
+          </h1>
+
+          <p className="sp-subhero">
+            Discover the difference between being the man who keeps trying to earn her
+            affection and the man she genuinely desires.
+          </p>
+          <p className="sp-p sp-lead" style={{ marginLeft: 'auto', marginRight: 'auto', marginTop: 18 }}>
+            Uncover what you&rsquo;ve been missing about women, attraction and the kind of man
+            who gets more affection, respect and consideration without constantly having to
+            prove his worth, overgive or sacrifice himself to keep her interested.
+          </p>
+          <p className="sp-byline">Written by Morpheus</p>
+
+          <div className="sp-hero-offer">
+            <div className="sp-hero-details">
+              <p className="sp-book-title">{BOOK_TITLE}</p>
+              <p className="sp-book-subtitle-hero">How To Become The Man Who Gets More Out of Women While Doing Less.</p>
+              <p className="sp-price">
+                <s className="sp-was">{REF_PRICE}</s> {PRICE}
+              </p>
+              <div className="sp-cta-row">
+                <Cta label="GET DESIRED MAN NOW" />
+              </div>
+              <p className="sp-reassurance">PDF eBook &middot; Instant digital access</p>
+              <TrustRow />
+            </div>
+            <div className="sp-hero-visual">
+              <img
+                className="sp-book"
+                src={HERO_IMG}
+                alt="DESIRED MAN — How To Become The Man Who Gets More Out Of Her While Doing Less"
+              />
+            </div>
+          </div>
         </div>
       </header>
 
-      <main className="lesson">
-        <div className="lesson-wrap">
+      {/* ================= THE FEAR ================= */}
+      <section className="sp-section">
+        <div className="sp-wrap">
+          <p className="sp-kicker">The problem</p>
+          <h2 className="sp-h2">THE FEAR OF LOSING HEAVILY WITH WOMEN IS REAL. BUT HAVE YOU UNDERSTOOD WHY YOU&rsquo;RE SO VULNERABLE TO IT?</h2>
 
-          {/* HERO */}
-          <header className="lesson-hero">
-            <p className="lesson-topline">
-              <span className="lesson-rec-dot"></span>
-              read this before you spend another kobo.
-            </p>
-            <p className="hw hw-note">start here.</p>
-            <h1 className="lesson-h1">
-              HOW TO BECOME THE MAN WHO<br />
-              <span className="lesson-uw">GETS MORE FROM WOMEN</span><br />
-              WHILE <span className="lesson-uw lesson-uw-red">SACRIFICING LESS</span>
-            </h1>
-            <p className="lesson-sub">
-              You worked hard. You provided. You protected. You did everything a good man is
-              supposed to do, and it still wasn&rsquo;t enough. This is how to become
-              the man she genuinely desires, not the one she uses, then leaves.
-            </p>
-            <img
-              className="lesson-hero-img"
-              src="/hero-guide.png"
-              alt="How to Become the Man Who Gets More From Women While Sacrificing Less - book cover"
-            />
-            <div className="lesson-cta-row">
-              <Cta />
-            </div>
-            <ul className="lesson-benefits">
-              <li>Six chapters</li>
-              <li>Digital ebook &middot; instant access</li>
-              <li>Promotional price &middot; {'\u20A6'}5,850</li>
-            </ul>
-            <p className="hw hw-price-note">one payment. no subscription.</p>
-          </header>
-
-          <PenFlourish />
-          <hr className="lesson-rule" />
-
-          {/* OPENING QUESTIONS */}
-          <section className="lesson-section">
-            <p className="lesson-p lesson-p-strong lesson-h2-as-p">Let me ask you something.</p>
-            <p className="lesson-p">
-              Have you ever looked at the amount of effort some men put into relationships and
-              wondered whether it&rsquo;s actually worth it?
-            </p>
-            <p className="lesson-p">
-              Think about it. A man can spend years building himself. He works hard. Makes
-              money. Becomes responsible. Takes care of his appearance. Learns to provide.
-              Makes himself available. Gives his time, attention, resources and commitment.
-            </p>
-            <p className="lesson-p">
-              He does everything he believes a good man is supposed to do. And when he finally
-              gets into a relationship, he expects something reasonable in return. Respect.
-              Appreciation. Affection. A woman who genuinely wants to be with him. A woman who
-              considers his feelings, values his presence and makes an effort to keep the
-              relationship healthy.
-            </p>
-            <p className="lesson-p">
-              But what happens when that&rsquo;s not what he gets? What happens when his
-              sacrifices become expected? When his generosity is taken for granted? When he has
-              to keep asking for the attention he once received freely?
-            </p>
-            <p className="lesson-p">
-              When he finds himself working harder and harder just to maintain a position he
-              thought he had already earned? And perhaps the most painful part: what
-              happens when a man gives a woman his best, only to discover that she doesn&rsquo;t
-              value him the way he expected?
-            </p>
-            <div className="lesson-figrow">
-              <div className="lesson-figcol">
-                <WomanObserving />
-                <p className="hw lesson-fig-cap">not valued.</p>
-              </div>
-            </div>
-            <p className="lesson-emphasis lesson-emphasis-red">
-              The worst feeling isn&rsquo;t necessarily what you spent on her. It&rsquo;s
-              discovering that all your investment meant very little to her.
-            </p>
-            <p className="lesson-p">
-              And it is not rare. Men who worked, provided and protected for years still get
-              rejected, cheated on and betrayed. Some of them only fully understand it
-              when the divorce papers arrive. It happens in the richest neighborhoods and the
-              humblest ones. It does not care how much you earn.
-            </p>
-            <p className="lesson-p">And that can change how a man sees relationships.</p>
-            <div className="lesson-figrow">
-              <div className="lesson-figcol">
-                <CoinDrain />
-                <p className="hw lesson-fig-cap">all that effort. for what?</p>
-              </div>
-            </div>
-            <p className="lesson-p">He starts asking himself questions.</p>
-            <ul className="lesson-ul">
-              <li>Is commitment really worth it?</li>
-              <li>Should I keep giving this much?</li>
-              <li>Why do some men seem to receive so much affection and consideration without constantly proving themselves?</li>
-              <li>Why does being responsible, successful and generous not automatically make me the man she wants?</li>
-            </ul>
-            <p className="lesson-p">
-              These are legitimate questions. And I think there&rsquo;s something important that
-              most men never stop to examine.
-            </p>
-          </section>
-
-          {/* WRONG PROBLEM */}
-          <section className="lesson-section">
-            <h2 className="lesson-h2">You may be trying to solve the wrong problem.</h2>
-            <p className="lesson-p">
-              Most men are taught that the way to become a better option for a woman is to
-              improve their circumstances. Make more money. Dress better. Get in shape. Buy
-              nicer things. Be more generous. Be more accommodating. Become the man who can
-              provide everything she needs.
-            </p>
-            <p className="lesson-p">
-              Now, there&rsquo;s nothing inherently wrong with these things. A man should
-              develop himself. He should work towards financial stability. He should take
-              responsibility for his life.
-            </p>
-            <p className="lesson-p">
-              But there&rsquo;s a problem with believing these things automatically translate
-              into desire. Being a good man doesn&rsquo;t automatically make you a desirable
-              man. <span className="lesson-uw">And being needed is not the same as being wanted.</span>
-            </p>
-            <p className="lesson-p">
-              A woman can appreciate what you provide without necessarily experiencing the kind
-              of attraction, admiration and desire you want from her. You can be useful to
-              someone without being their first choice. You can be responsible without being
-              respected. You can make sacrifices without receiving genuine appreciation. And
-              you can do everything you believe is right, yet still find yourself trying to earn
-              something that should be freely given in a healthy relationship.
-            </p>
-            <p className="hw hw-arrow-note">&#8628; this is where men get caught</p>
-            <p className="lesson-p">
-              This is where many men get caught. They assume the answer is to give more. So
-              they give more. They become more available. They become more accommodating. They
-              overlook things they shouldn&rsquo;t overlook. They suppress their opinions to
-              avoid conflict. They negotiate their boundaries because they&rsquo;re afraid of
-              losing the relationship.
-            </p>
-            <p className="lesson-p">
-              And slowly, without realising it, they begin to make their own happiness dependent
-              on how a woman treats them. They become so concerned with keeping her that they
-              forget to consider whether the relationship is actually good for them.
-            </p>
-            <p className="lesson-p lesson-p-circled">
-              Without realising it, he has put his neck in her hands.
-            </p>
-            <p className="hw hw-sm hw-readagain">read that again.</p>
-            <p className="lesson-p lesson-p-strong">
-              And that&rsquo;s not the position you want to be in.
-            </p>
-            <div className="lesson-figrow">
-              <div className="lesson-figcol">
-                <NeckInHands />
-                <p className="hw lesson-fig-cap">literal.</p>
-              </div>
-            </div>
-          </section>
-
-          {/* TWO MEN */}
-          <section className="lesson-section">
-            <h2 className="lesson-h2">There is a different kind of man.</h2>
-            <p className="lesson-p">
-              Consider two men. Both have money. Both are responsible. Both are interested in
-              women. Both want a meaningful relationship. But observe how differently they
-              operate.
-            </p>
-            <p className="lesson-p">
-              The first man is constantly concerned about how he&rsquo;s being perceived. He
-              wants to impress. He worries about saying the wrong thing. He gives more when he
-              senses distance. He struggles to express dissatisfaction because he doesn&rsquo;t
-              want to upset her. When she withdraws, he becomes anxious. When she doesn&rsquo;t
-              reciprocate, he tries harder. His decisions are often influenced by one
-              underlying fear: What if I lose her?
-            </p>
-            <p className="lesson-p">
-              Now consider the second man. He is interested in her, but he doesn&rsquo;t
-              abandon himself in the process. He can express affection without becoming
-              desperate for it to be returned immediately. He can give without feeling entitled
-              to control her. He can disagree without becoming afraid. He has his own
-              standards, direction and priorities. He doesn&rsquo;t need to manufacture an
-              impressive personality to earn approval. And when something doesn&rsquo;t work for
-              him, he can acknowledge it instead of negotiating against himself.
-            </p>
-            <p className="lesson-p lesson-p-strong">Notice the difference?</p>
-            <p className="lesson-p">
-              It&rsquo;s not necessarily their income. It&rsquo;s not necessarily their
-              appearance. It&rsquo;s not even how much they spend on women. It&rsquo;s the
-              position they occupy within themselves. One man approaches relationships hoping to
-              be chosen. The other approaches relationships <span className="lesson-uw">knowing that he is also choosing.</span>
-            </p>
-            <p className="lesson-p">
-              And that difference changes the way they behave. It changes what they tolerate.
-              It changes how they communicate. It changes how they give. It changes the kind of
-              relationship they are willing to participate in.
-            </p>
-            <div className="lesson-figrow">
-              <div className="lesson-figcol">
-                <ManAnxious />
-                <p className="hw lesson-fig-cap">hoping to be chosen</p>
-              </div>
-              <div className="lesson-figcol">
-                <ManCalm />
-                <p className="hw lesson-fig-cap">knowing he is also choosing</p>
-              </div>
-            </div>
-            <p className="lesson-p lesson-p-strong">
-              This is the distinction I want you to understand.
-            </p>
-          </section>
-
-          {/* DESIRABLE */}
-          <section className="lesson-section">
-            <h2 className="lesson-h2">What makes a man genuinely desirable?</h2>
-            <p className="lesson-p">
-              Let&rsquo;s get something straight. Being desirable doesn&rsquo;t mean becoming
-              rich enough to purchase someone&rsquo;s attention. It doesn&rsquo;t mean becoming
-              physically perfect. It doesn&rsquo;t mean learning a collection of tricks to
-              manipulate women. And it certainly doesn&rsquo;t mean becoming a man who treats
-              women badly.
-            </p>
-            <p className="lesson-p">
-              It means developing the qualities that make your presence attractive and your
-              character worthy of respect. Think about the men you naturally respect. The ones
-              who don&rsquo;t constantly seek approval. The ones who can stand their ground
-              without throwing tantrums. The ones who are comfortable expressing what they
-              think. The ones who have direction. The ones who aren&rsquo;t easily shaken by
-              every opinion, disagreement or change in someone&rsquo;s mood.
-            </p>
-            <p className="lesson-p">
-              The ones who can be playful without being foolish, affectionate without being
-              needy and generous without abandoning their own interests.
-            </p>
-            <p className="lesson-p">
-              These qualities have something in common. They come from a man who is not
-              constantly fighting an internal battle for approval. He is not trying to convince
-              everyone that he is enough. He is not desperately looking outside himself for
-              permission to feel valuable. He has a sense of himself that doesn&rsquo;t collapse
-              every time somebody fails to validate him.
-            </p>
-            <p className="lesson-p">
-              And this is important because people experience more than the words you say. They
-              experience how you carry yourself. How you respond under pressure. Whether you
-              can express a disagreement. Whether you are comfortable with silence. Whether
-              your actions reflect your actual convictions.
-            </p>
-            <div className="lesson-figrow">
-              <div className="lesson-figcol">
-                <WomanObserving />
-                <p className="hw lesson-fig-cap">how you carry yourself</p>
-              </div>
-            </div>
-            <p className="lesson-emphasis">
-              You can try to perform confidence, but eventually your behaviour will reveal
-              whether you actually possess it. The goal isn&rsquo;t to look like a confident
-              man. It&rsquo;s to become a man who no longer needs to perform confidence.
-            </p>
-          </section>
-
-          {/* PERSONAL STORY */}
-          <section className="lesson-section">
-            <h2 className="lesson-h2">I didn&rsquo;t always understand this.</h2>
-            <p className="lesson-p lesson-dropcap">
-              There was a time when I felt almost invisible around women. I could dress well. I
-              could make an effort. I could read about confidence and try to improve how I
-              presented myself. But something still felt missing.
-            </p>
-            <p className="lesson-p">
-              I remember being at university and having an experience that made me question how
-              I was perceived. A female friend described me as a nerd. It made me feel out of
-              place, especially around the kind of social environment I wanted to be
-              comfortable in. I didn&rsquo;t like how I felt.
-            </p>
-            <div className="lesson-figrow">
-              <div className="lesson-figcol">
-                <ManNerd />
-                <p className="hw lesson-fig-cap">me, at university</p>
-              </div>
-            </div>
-            <p className="lesson-p">
-              So I began looking for answers. I read books. I changed aspects of my lifestyle. I
-              studied confidence. I tried affirmations and different approaches to changing how
-              I saw myself. I was looking for a real internal shift, not just another way to
-              impress people.
-            </p>
-            <p className="lesson-p">
-              Eventually, I discovered <span className="hw hw-phrase">a private practice</span> that changed the way I
-              approached myself. What surprised me wasn&rsquo;t simply what happened around me.
-              It was what began happening within me.
-            </p>
-            <p className="lesson-p">
-              I started feeling more self-possessed. Less concerned with how people perceived
-              me. More comfortable in my own presence. I noticed changes in how I spoke, how I
-              carried myself and how I responded to situations that previously made me
-              uncomfortable. I began noticing different reactions from people too. I felt more
-              visible. More comfortable being seen. More willing to express myself.
-            </p>
-            <p className="lesson-p">
-              I don&rsquo;t present my personal experience as a guarantee that everyone will
-              experience the same reactions. But it made me question something important: What
-              if the man who struggles to receive the treatment he wants is not necessarily
-              missing another external achievement? What if part of the answer lies in the
-              relationship he has with himself?
-            </p>
-            <p className="lesson-emphasis lesson-green">
-              That question changed the direction of my thinking. And it is the reason I put
-              these ideas together.
-            </p>
-          </section>
-
-          {/* INTERNAL TRANSFORMATION */}
-          <section className="lesson-section">
-            <h2 className="lesson-h2">The real transformation is internal.</h2>
-            <p className="lesson-p">I want you to imagine something.</p>
-            <p className="lesson-p lesson-imagine">
-              Imagine being able to enter a relationship without feeling that you must
-              constantly prove your worth. Imagine being able to express what you want without
-              rehearsing every sentence because you&rsquo;re afraid of her reaction. Imagine
-              giving a woman something because you genuinely want to, not because you&rsquo;re
-              hoping it will make her love you more.
-            </p>
-            <p className="lesson-p lesson-imagine">
-              Imagine being able to recognise when your effort is not being reciprocated without
-              desperately trying to negotiate a different outcome. Imagine being able to love
-              deeply without making another person&rsquo;s decisions the foundation of your
-              self-worth.
-            </p>
-            <p className="lesson-p lesson-p-strong">
-              That&rsquo;s a different experience of relationships. And it&rsquo;s a much
-              better position from which to make decisions about commitment.
-            </p>
-            <p className="lesson-p">
-              Because the objective isn&rsquo;t to stop loving. It&rsquo;s not to stop
-              providing. It&rsquo;s not to become selfish or emotionally unavailable. It&rsquo;s
-              to stop abandoning yourself in the process of loving someone else.
-            </p>
-            <p className="lesson-emphasis lesson-green">
-              You should be able to give your best without feeling that you&rsquo;ve handed
-              someone else control over your entire life. And you should be able to expect
-              mutual respect without begging for it.
-            </p>
-            <div className="lesson-figrow">
-              <div className="lesson-figcol">
-                <GivingPair />
-                <p className="hw lesson-fig-cap">give your best. keep yourself.</p>
-              </div>
-            </div>
-            <p className="lesson-p">
-              Of course, no personal development method can guarantee that another person will
-              never betray you, reject you or leave. You cannot control another person&rsquo;s
-              character. But you can change the position from which you choose, love, give and
-              respond.
-            </p>
-            <p className="lesson-p">
-              You can become more discerning about whom you commit to. You can stop treating
-              every relationship as something you must preserve at any cost. And you can build a
-              life in which your entire sense of value does not depend on whether a woman
-              chooses to stay.
-            </p>
-          </section>
-
-          <PenFlourish />
-          <hr className="lesson-rule" />
-
-          {/* WHAT'S INSIDE */}
-          <section className="lesson-section">
-            <h2 className="lesson-h2">This is what I want you to discover.</h2>
-            <p className="lesson-p">
-              I put these ideas into a practical, concise guide:{' '}
-              <em>How to Become the Man Who Gets More From Women While Sacrificing Less</em>.
-            </p>
-            <p className="lesson-p">
-              This isn&rsquo;t another collection of generic dating tips. It is an introduction
-              to a different way of understanding attraction, relationships and the man you need
-              to become to experience them differently.
-            </p>
-            <p className="hw hw-chapters-note">inside, you&rsquo;ll discover:</p>
-            <div className="lesson-chapters">
-              {CHAPTERS.map((ch) => (
-                <div className="lesson-chapter" key={ch.num}>
-                  <p className="lesson-ch-num">Chapter {ch.num}</p>
-                  <h3 className={ch.green ? 'lesson-ch-title lesson-green' : 'lesson-ch-title'}>{ch.title}</h3>
-                  <p className="lesson-p">{ch.body}</p>
-                </div>
-              ))}
-            </div>
-            <p className="lesson-emphasis lesson-green">
-              The objective is simple: to help you stop approaching relationships as a man who
-              must constantly prove himself, and begin operating as a man who understands his
-              own value.
-            </p>
-          </section>
-
-          {/* WHO FOR */}
-          <section className="lesson-section">
-            <h2 className="lesson-h2">Who is this book for?</h2>
-            <p className="lesson-p">This book is for you if:</p>
-            <ul className="lesson-ul">
-              {FOR_WHO.map((item, i) => (
-                <li key={i}>{item}</li>
-              ))}
-            </ul>
-            <p className="lesson-p">
-              It is not a promise that every woman will desire you. It is not a guide to
-              controlling women. And it is not an excuse to avoid responsibility or become a
-              selfish man. It is about developing yourself so that you can participate in
-              relationships from a healthier position.
-            </p>
-          </section>
-
-          {/* TESTIMONIALS - reader stories */}
-          <section className="lesson-section">
-            <h2 className="lesson-h2">But don&rsquo;t just take my word for it&hellip;</h2>
-            <p className="lesson-p">
-              Sometimes, the most convincing evidence isn&rsquo;t what a man says about his own
-              transformation. It&rsquo;s what the people closest to him begin to notice.
-            </p>
-            <p className="lesson-p">
-              One client shared something his wife said after she began noticing a difference
-              in him.
-            </p>
-            <p className="lesson-p">Her words?</p>
-            <blockquote className="lesson-t-quote lesson-testimonial">
-              &ldquo;Somehow, I didn&rsquo;t want to believe it, but I now started seeing my
-              husband as hot. How did that happen? What did you do to my man?&rdquo;
-            </blockquote>
-            <p className="lesson-p">Think about that for a moment.</p>
-            <p className="lesson-p">
-              She wasn&rsquo;t responding to a new outfit, an expensive gift or some elaborate
-              attempt to impress her.
-            </p>
-            <p className="lesson-p">
-              She was noticing something different about the man himself.
-            </p>
-            <p className="lesson-p">
-              And then there was another client who had previously described feeling invisible,
-              as though he constantly had to overperform just to get noticed.
-            </p>
-            <p className="lesson-p">
-              By the third day of beginning the practice, he reported feeling a noticeable shift.
-              He described it as:
-            </p>
-            <blockquote className="lesson-t-quote lesson-testimonial">
-              &ldquo;Like everyone now notices him.&rdquo;
-            </blockquote>
-            <p className="lesson-p lesson-p-strong">
-              These are individual experiences, not promises that everyone will experience the
-              same results.
-            </p>
-            <p className="lesson-p">
-              But they point towards something worth understanding:
-            </p>
-            <p className="lesson-emphasis lesson-emphasis-red">
-              There&rsquo;s a difference between trying harder to get attention and becoming a
-              man who is comfortable in himself and no longer depends on that attention to feel
-              worthy.
-            </p>
-            <p className="lesson-p lesson-p-strong">And that&rsquo;s exactly what DESIRED MAN is about.</p>
-          </section>
-
-          {/* NEXT STEP */}
-          <section className="lesson-section">
-            <h2 className="lesson-h2">Your next step</h2>
-            <p className="lesson-p">
-              You can continue doing what you&rsquo;ve always done. Keep assuming that more
-              money, more attention, more sacrifice and more accommodation will eventually
-              produce the treatment you want.
-            </p>
-            <p className="lesson-p">
-              Or you can take some time to understand the possibility that you&rsquo;ve been
-              overlooking something important. You don&rsquo;t need another five years of trial
-              and error to begin examining a different approach. You can start with this book.
-              Read it. Question your existing assumptions. Understand the principles. And
-              decide what you need to change.
-            </p>
-            <div className="lesson-cta-row">
-              <Cta />
-            </div>
-          </section>
-
-          {/* PRICE */}
-          <section className="lesson-section" id="offer">
-            <h2 className="lesson-h2">Get the ebook today</h2>
-            <p className="lesson-p lesson-p-strong">
-              How to Become the Man Who Gets More From Women While Sacrificing Less
-            </p>
-            <p className="lesson-p">
-              <s className="lesson-was">Regular price</s>
-            </p>
-            <p className="hw hw-promo-label">PROMOTIONAL PRICE</p>
-            <p className="lesson-price lesson-price-circled">
-              {'\u20A6'}5,850
-            </p>
-            <p className="lesson-sub">
-              A practical guide to understanding desirability, self-command, identity and
-              relationships. Delivered through Nestuge after purchase.
-            </p>
-            <div className="lesson-cta-row">
-              <Cta />
-            </div>
-          </section>
-
-          {/* FAQ */}
-          <section className="lesson-section">
-            <h2 className="lesson-h2">Frequently asked questions</h2>
-            <div className="lesson-faq">
-              {FAQS.map((faq, i) => (
-                <details className="lesson-faq-item" key={i}>
-                  <summary>{faq.q}</summary>
-                  <p className="lesson-p">{faq.a}</p>
-                </details>
-              ))}
-            </div>
-          </section>
-
-          <PenFlourish />
-
-          {/* FINAL CLOSE */}
-          <section className="lesson-section" ref={finalCtaRef}>
-            <h2 className="lesson-h2">You did everything they told you to do. It still wasn&rsquo;t enough.</h2>
-            <p className="lesson-p">
-              You worked. You provided. You protected. You made yourself useful, available,
-              dependable, the kind of man every woman says she wants. And somewhere
-              along the way, the respect became expectation, the expectation became
-              entitlement, and the marriage became a transaction you were slowly losing.
-            </p>
-            <p className="lesson-p">
-              Then came the divorce papers. Or the betrayal. Or the moment you realized she
-              never saw you, only what you could give her.
-            </p>
-            <p className="lesson-p">
-              Here is the part nobody tells you: this is not a you problem. It does not matter
-              how much money you make or how high you climb. Men with fame, fortune and
-              everything money can buy have stood exactly where you are standing, at
-              the end of a relationship where everything they gave counted for nothing.
-              Nobody is exempt.
-            </p>
-            <div className="lesson-figrow">
-              <div className="lesson-figcol">
-                <AdmissionTurnstile />
-                <p className="hw lesson-fig-cap">everything you gave. still not enough.</p>
-              </div>
-            </div>
-            <p className="lesson-p">
-              But there is another way not to lose. It is called being a Desired Man.
-            </p>
-            <p className="lesson-p">
-              Here is the part most men never understand: when a woman desires <em>you</em>,
-              not what you provide, not what you can do for her, but you, you no
-              longer have to offer as much to keep her. Your person is already desired. That is
-              the moat. While other men are pouring money, time and energy into a relationship
-              just to stay relevant, you are already wanted for who you are.
-            </p>
-            <p className="lesson-emphasis lesson-emphasis-red">
-              Being desired means you give because you choose to, not because you have
-              to prove your worth.
-            </p>
-            <p className="lesson-p lesson-p-strong">
-              Get your copy of <em>How to Become the Man Who Gets More From Women While
-              Sacrificing Less</em>.
-            </p>
-            <p className="hw hw-promo-label">PROMOTIONAL PRICE</p>
-            <p className="lesson-price">{'\u20A6'}5,850</p>
-            <div className="lesson-cta-row">
-              <Cta />
-            </div>
-          </section>
-
-          <footer className="lesson-footer">
-            <p>DESIRED MAN &middot; desiredman.com.ng</p>
-          </footer>
-        </div>
-
-        {/* STICKY MOBILE BAR */}
-        {showSticky && (
-          <div className="lesson-sticky">
-            <span className="lesson-sticky-price">{'\u20A6'}5,850</span>
-            <a
-              href={checkoutHref}
-              className="lesson-sticky-btn"
-              onClick={() => trackCheckout('StickyBarCTAClick')}
-            >
-              GET THE EBOOK
-            </a>
+          <p className="sp-hinge">Imagine giving a woman the best years of your life.</p>
+          <p className="sp-p">
+            You support her, spend on her, make sacrifices, put her needs into consideration
+            and do everything you believe a good man should do.
+          </p>
+          <p className="sp-p">
+            You invest your money, time, attention, affection and emotional energy into
+            building a relationship.
+          </p>
+          <p className="sp-p">
+            Yet, somewhere deep down, you still have this uncomfortable fear:
+          </p>
+          <p className="sp-pull">
+            What if, despite everything I&rsquo;ve invested, she doesn&rsquo;t genuinely desire me?
+          </p>
+          <p className="sp-p">What if she appreciates what I provide but doesn&rsquo;t feel that special attraction towards me?</p>
+          <p className="sp-p">What if another man comes along and receives the affection, attention, excitement and consideration I&rsquo;ve been struggling to get?</p>
+          <p className="sp-p">What if I&rsquo;m giving her my best while she doesn&rsquo;t particularly feel compelled to give me hers?</p>
+          <p className="sp-p">And what if, after everything, she cheats, betrays me, disrespects me or simply walks away?</p>
+          <p className="sp-hinge">That&rsquo;s the fear behind negative relationship ROI.</p>
+          <p className="sp-p">It&rsquo;s not just the money you could lose.</p>
+          <p className="sp-p">It&rsquo;s the years, effort, emotional investment and sacrifices that may never be reciprocated.</p>
+          <p className="sp-p">
+            It&rsquo;s the possibility of giving a woman everything you have, only to discover
+            that you never occupied the place in her heart you thought you did.
+          </p>
+          <p className="sp-p">
+            And if you&rsquo;ve experienced anything like this, you probably understand why
+            some men become afraid of investing deeply in relationships.
+          </p>
+          <ul className="sp-list">
+            <li>They don&rsquo;t want to be the man who does everything and still gets treated like an option.</li>
+            <li>They don&rsquo;t want to be the man who provides everything but struggles to receive affection.</li>
+            <li>They don&rsquo;t want to be the man who discovers that another man can receive more from the same woman without making half the sacrifices.</li>
+          </ul>
+          <p className="sp-hinge">But here&rsquo;s something I want you to consider.</p>
+          <p className="sp-p">
+            What if this fear is telling you something important about the position you&rsquo;re
+            operating from?
+          </p>
+          <p className="sp-p">
+            What if you&rsquo;re worried about losing so heavily because you understand, perhaps
+            without consciously admitting it, that your investment alone doesn&rsquo;t give you
+            the leverage you need?
+          </p>
+          <p className="sp-hinge">Let me explain.</p>
+          <div className="sp-cta-row">
+            <Cta label="GET THE BOOK NOW" />
           </div>
-        )}
-      </main>
-    </>
+        </div>
+      </section>
+
+      {/* ================= THE LEVERAGE ================= */}
+      <section className="sp-section sp-section-alt">
+        <div className="sp-wrap">
+          <p className="sp-kicker">The leverage</p>
+          <h2 className="sp-h2">THE MAN WHO HAS THE LEVERAGE OF DESIRABILITY DOESN&rsquo;T HAVE TO KEEP CHASING THE SAME RETURNS.</h2>
+
+          <p className="sp-hinge">Think about the difference between being needed and being desired.</p>
+          <p className="sp-p">
+            A woman can appreciate a man because he&rsquo;s responsible. She can value him
+            because he&rsquo;s financially supportive. She can enjoy the comfort, stability and
+            convenience he brings into her life.
+          </p>
+          <p className="sp-p">And those things can matter in a relationship.</p>
+          <p className="sp-p">
+            But being appreciated for what you provide isn&rsquo;t necessarily the same as being
+            genuinely desired for who you are.
+          </p>
+          <p className="sp-p">
+            There&rsquo;s a difference between a woman who appreciates having you around because
+            of what you do for her and a woman who genuinely enjoys your presence, feels
+            attracted to you and willingly wants to invest in the relationship.
+          </p>
+          <p className="sp-hinge">And this distinction matters more than many men realise.</p>
+          <p className="sp-p">
+            Because genuine desire can influence how willingly a woman expresses affection,
+            attention, enthusiasm and consideration towards the man she&rsquo;s with.
+          </p>
+          <p className="sp-p">Think about the men you&rsquo;ve seen whose women seem genuinely happy to be around them.</p>
+          <ul className="sp-list">
+            <li>She initiates affection. She makes time for him. She enjoys his company.</li>
+            <li>She wants to be close to him. She takes an interest in his life and willingly contributes to the relationship.</li>
+            <li>He doesn&rsquo;t have to constantly manufacture reasons for her to show affection.</li>
+          </ul>
+          <p className="sp-p">
+            Of course, every healthy relationship requires effort from both people. Desire
+            doesn&rsquo;t eliminate disagreements, difficulties or the need to invest.
+          </p>
+          <p className="sp-p">
+            But there&rsquo;s a meaningful difference between investing in a relationship where
+            affection and effort flow both ways and constantly trying to earn the affection of
+            someone who isn&rsquo;t meeting you halfway.
+          </p>
+          <p className="sp-hinge">Now, here&rsquo;s where things get interesting.</p>
+          <p className="sp-p">The man who is genuinely desired has something many men overlook.</p>
+          <p className="sp-hinge">He has leverage.</p>
+          <p className="sp-p">Not leverage to control a woman. Not leverage to force her to stay or make her do things against her will.</p>
+          <p className="sp-p">But the leverage that comes from being a man she genuinely wants to be with.</p>
+          <p className="sp-p">
+            He doesn&rsquo;t have to rely entirely on what he provides to make himself valuable
+            in her eyes. His presence, identity, confidence and the way he carries himself are
+            part of what makes him desirable.
+          </p>
+          <p className="sp-p">
+            And because he isn&rsquo;t approaching the relationship from a position of
+            desperation, he doesn&rsquo;t have to constantly overcompensate just to feel secure.
+          </p>
+          <ul className="sp-list">
+            <li>He can invest without feeling that he&rsquo;s buying affection.</li>
+            <li>He can give without feeling that he&rsquo;s begging for appreciation.</li>
+            <li>He can enjoy a woman&rsquo;s attention without becoming dependent on it.</li>
+          </ul>
+          <p className="sp-pull">This is the leverage of desirability.</p>
+          <p className="sp-p">And it changes the way you experience relationships.</p>
+
+          <h3 className="sp-h3">SO WHAT IF YOU BECAME THAT MAN?</h3>
+          <p className="sp-p">Imagine being with a woman who genuinely enjoys your presence.</p>
+          <ul className="sp-list">
+            <li>She initiates affection. She makes time for you. She expresses her interest.</li>
+            <li>She wants to know what&rsquo;s happening in your life. She willingly contributes to the relationship.</li>
+          </ul>
+          <p className="sp-p">
+            You aren&rsquo;t constantly wondering where you stand or trying to figure out what
+            else you need to do to keep her interested.
+          </p>
+          <p className="sp-p">
+            You can love her without losing yourself. Provide without feeling exploited. Make
+            sacrifices without feeling that you&rsquo;re the only one investing.
+          </p>
+          <p className="sp-p">
+            And perhaps most importantly, you can enjoy what a woman brings into your life
+            without feeling that you must continually prove that you&rsquo;re worthy of
+            receiving it.
+          </p>
+          <p className="sp-pull">You begin to experience more without constantly having to do more.</p>
+          <p className="sp-p">
+            That&rsquo;s the position we&rsquo;re talking about. The position of a man who is
+            genuinely desired, respected and appreciated.
+          </p>
+          <p className="sp-p">And it raises one very important question:</p>
+          <p className="sp-hinge">What does it take to become that man?</p>
+        </div>
+      </section>
+
+      {/* ================= 7 DEADLY REASONS ================= */}
+      <section className="sp-section">
+        <div className="sp-wrap">
+          <p className="sp-kicker">Be honest with yourself</p>
+          <h2 className="sp-h2">THE 7 DEADLY REASONS WHY MEN LOSE HEAVILY WITH WOMEN</h2>
+          <p className="sp-p">
+            Before we get to the answer, you need to understand some of the ways men unknowingly
+            put themselves on the losing end of relationships.
+          </p>
+          <p className="sp-p">
+            These are not necessarily the same problems every man experiences. But if you
+            recognise yourself in several of them, you may begin to understand why your
+            investment doesn&rsquo;t always translate into the affection and consideration you
+            want.
+          </p>
+
+          <div className="sp-reasons">
+            {REASONS.map((r, i) => (
+              <div className="sp-reason" key={i}>
+                <p className="sp-reason-num">{`REASON ${String(i + 1).padStart(2, '0')}`}</p>
+                <p className="sp-reason-title">{r.title}</p>
+                {r.paras.map((p, j) => (
+                  <p className="sp-p" key={j}>{p}</p>
+                ))}
+              </div>
+            ))}
+          </div>
+
+          <p className="sp-pull">
+            The common thread is not that you should stop being generous, successful or loving.
+          </p>
+          <p className="sp-p">
+            It&rsquo;s that these things cannot replace the leverage of genuine desirability.
+          </p>
+          <p className="sp-p">And that&rsquo;s the part I want you to understand.</p>
+          <div className="sp-cta-row">
+            <Cta label="I WANT TO BECOME THE DESIRED MAN" />
+          </div>
+        </div>
+      </section>
+
+      {/* ================= THE CONFIDENT MAN ================= */}
+      <section className="sp-section sp-section-alt">
+        <div className="sp-wrap">
+          <p className="sp-kicker">The overlooked man</p>
+          <h2 className="sp-h2">WHAT DOES THE DESIRED MAN UNDERSTAND THAT OTHER MEN OVERLOOK?</h2>
+
+          <p className="sp-hinge">Think about that man you&rsquo;ve probably seen before.</p>
+          <p className="sp-p">The one who seems remarkably comfortable around women.</p>
+          <p className="sp-p">He isn&rsquo;t intimidated by their beauty. He doesn&rsquo;t struggle to express himself. He isn&rsquo;t constantly trying to impress them or worrying about whether they&rsquo;re impressed.</p>
+          <ul className="sp-list">
+            <li>He&rsquo;s relaxed. He&rsquo;s decisive. He&rsquo;s playful. He&rsquo;s bold.</li>
+            <li>He knows what he wants and isn&rsquo;t afraid to pursue it.</li>
+            <li>He doesn&rsquo;t beg for attention, desperately chase approval or act as though a woman&rsquo;s acceptance is the ultimate validation of his worth.</li>
+          </ul>
+          <p className="sp-p">There&rsquo;s something about him that makes him appear completely comfortable with himself.</p>
+          <p className="sp-p">And women often describe men like this using one particular word:</p>
+          <p className="sp-pull">CONFIDENT.</p>
+          <p className="sp-hinge">But here&rsquo;s the problem.</p>
+          <p className="sp-p">
+            Most men already know women are attracted to confidence. They&rsquo;ve heard it
+            countless times. They&rsquo;ve read about it, watched videos about it and probably
+            tried to develop it themselves.
+          </p>
+          <p className="sp-p">I know because I&rsquo;ve been there.</p>
+          <p className="sp-p">
+            I&rsquo;ve tried to become more confident around women. I&rsquo;ve tried to develop
+            that swagger, that boldness, that ease that makes a man naturally comfortable in his
+            own skin.
+          </p>
+          <p className="sp-p">
+            But there&rsquo;s a difference between knowing confidence is attractive and actually
+            experiencing it.
+          </p>
+          <p className="sp-p">You can tell yourself to stop caring what people think, but still find yourself worrying about how you&rsquo;re being perceived.</p>
+          <p className="sp-p">You can read a book about self-esteem, watch motivational videos and repeat positive affirmations, yet still feel anxious when you&rsquo;re around a woman you really like.</p>
+          <p className="sp-p">You can imitate the outward behaviour of a confident man without experiencing the internal certainty that makes those behaviours natural.</p>
+          <p className="sp-hinge">So what if confidence isn&rsquo;t the deepest thing you&rsquo;re looking for?</p>
+          <p className="sp-p">
+            What if the qualities women often describe as confidence, boldness, self-assurance,
+            decisiveness and charisma are expressions of something much deeper?
+          </p>
+          <p className="sp-pull">
+            What if the secret is being so full of yourself that you no longer need to look
+            outside yourself to feel complete?
+          </p>
+          <p className="sp-hinge">Think about what that means.</p>
+          <p className="sp-p">
+            A man who is genuinely full of himself knows who he is. He has his own identity,
+            standards, preferences and convictions.
+          </p>
+          <p className="sp-p">He knows what he wants and is comfortable pursuing it.</p>
+          <p className="sp-p">He doesn&rsquo;t need to beg a woman to choose him, constantly chase her attention or sacrifice his identity to maintain her interest.</p>
+          <p className="sp-p">He can desire a woman without becoming desperate for her. He can express sexual interest without pressuring her or making her response responsible for his sense of worth.</p>
+          <p className="sp-p">He isn&rsquo;t trying to extract validation from every interaction.</p>
+          <p className="sp-hinge">He&rsquo;s simply comfortable being himself.</p>
+          <p className="sp-p">And that comfort changes the way he carries himself.</p>
+          <p className="sp-p">He&rsquo;s relaxed rather than anxious. Decisive rather than hesitant. Expressive rather than inhibited. Bold rather than intimidated.</p>
+          <p className="sp-p">
+            He doesn&rsquo;t have to manufacture an appearance of confidence because he&rsquo;s no
+            longer operating from that internal sense of inadequacy.
+          </p>
+          <p className="sp-pull">That&rsquo;s the kind of man we&rsquo;re talking about.</p>
+          <p className="sp-p">Not an arrogant man. Not a man who believes women are beneath him. Not a man who treats relationships like a competition.</p>
+          <p className="sp-p">
+            A man who is so grounded in his own identity that he doesn&rsquo;t have to abandon
+            himself to be accepted by someone else.
+          </p>
+          <p className="sp-p">And this brings me to something that changed my understanding of attraction.</p>
+        </div>
+      </section>
+
+      {/* ================= MY STORY ================= */}
+      <section className="sp-section">
+        <div className="sp-wrap">
+          <p className="sp-kicker">My story</p>
+          <h2 className="sp-h2">I WAS LOOKING FOR ANSWERS EVERYWHERE. THEN AN UNLIKELY ENCOUNTER INTRODUCED ME TO A PRACTICE I HAD NEVER CONSIDERED.</h2>
+
+          <p className="sp-p">A few years ago, I wasn&rsquo;t the man I&rsquo;m describing.</p>
+          <p className="sp-p">I remember feeling invisible around people.</p>
+          <p className="sp-p">Back in university, I was the nerd among my friends.</p>
+          <p className="sp-p">
+            I wasn&rsquo;t naturally comfortable in the way I wanted to be. I would sometimes
+            walk around with my head bent, looking down at the floor.
+          </p>
+          <p className="sp-p">
+            And when it came to women, particularly women I found attractive, I could feel that
+            underlying anxiety.
+          </p>
+          <p className="sp-p">I wanted to become more confident. I wanted to carry myself differently. I wanted to stop feeling intimidated and overlooked.</p>
+          <p className="sp-hinge">So I tried the usual things.</p>
+          <p className="sp-p">
+            I consumed confidence advice. I tried affirmations. I looked for ways to improve my
+            self-esteem. I even experimented with acting detached and pretending not to care.
+          </p>
+          <p className="sp-p">
+            Sometimes I could imitate the behaviour, but it didn&rsquo;t feel natural. I was
+            still performing confidence rather than experiencing it.
+          </p>
+          <p className="sp-hinge">Eventually, I became frustrated.</p>
+          <p className="sp-p">
+            I was tired of searching, tired of trying to piece everything together and almost
+            ready to give up.
+          </p>
+          <p className="sp-p">
+            Then I encountered someone who changed what I thought I understood about women and
+            attraction.
+          </p>
+          <p className="sp-pull">A top pimp.</p>
+          <p className="sp-hinge">Yes, a pimp.</p>
+          <p className="sp-p">
+            Now, you might wonder why I would take lessons about attraction from a pimp. Think
+            about it. These were men who had spent years navigating interactions with women and
+            studying the dynamics of attraction.
+          </p>
+          <p className="sp-p">
+            But what really caught my attention was that he didn&rsquo;t simply tell me to act
+            confident, pretend not to care or learn another way to impress women.
+          </p>
+          <p className="sp-p">He introduced me to a practice.</p>
+          <p className="sp-p">A literal practice connected to the philosophy of being FULL OF YOURSELF.</p>
+          <p className="sp-p">At first, it sounded almost too simple. Even strange.</p>
+          <p className="sp-p">But I decided to try it. And what followed was something I hadn&rsquo;t anticipated.</p>
+
+          <h3 className="sp-h3">WHAT HAPPENED WHEN I PUT THE PRACTICE INTO ACTION</h3>
+          <p className="sp-p">I began noticing changes in the way I carried myself.</p>
+          <ul className="sp-list">
+            <li>My posture became naturally upright. I no longer had to consciously push out my chest or remind myself to stand tall. It simply became my natural disposition.</li>
+            <li>Previously, I would walk with my head bent, looking down at the floor. Now, I found myself looking straight ahead, making eye contact with people without feeling intimidated or worrying so much about what they might think of me.</li>
+            <li>I also noticed a change in how I approached everyday situations. Even when playing football, I noticed a new sense of certainty. I could make mistakes without getting caught up in them or allowing them to shake my confidence. I simply moved on.</li>
+          </ul>
+          <p className="sp-p">And then I began noticing changes in some of my interactions with women.</p>
+          <p className="sp-p">Some seemed hesitant to maintain eye contact. Others stumbled over their words or appeared unusually flustered around me.</p>
+          <p className="sp-p">
+            I couldn&rsquo;t know exactly what they were thinking, but these interactions felt
+            different from what I had been accustomed to.
+          </p>
+          <p className="sp-p">I remember thinking:</p>
+          <p className="sp-pull">Something about the way I was showing up had changed.</p>
+          <p className="sp-p">But perhaps the most profound discovery was what I began to understand about myself.</p>
+          <p className="sp-p">
+            When a man doesn&rsquo;t feel whole within himself, he constantly looks outside
+            himself for something to fill the gap. He seeks approval, validation, affection and
+            reassurance, often without even realising how much he depends on them.
+          </p>
+          <p className="sp-p">
+            But when he develops a stronger sense of wholeness, his entire approach changes. He
+            no longer moves through life desperately seeking something to complete him. He has
+            something within himself to express, rather than an emptiness he needs someone else
+            to fill.
+          </p>
+          <ul className="sp-list">
+            <li>I felt less needy. I felt more comfortable being myself.</li>
+            <li>I wasn&rsquo;t constantly thinking about what to say, how to impress or whether someone approved of me.</li>
+          </ul>
+          <p className="sp-p">And I began to understand something I had previously overlooked.</p>
+          <p className="sp-pull">
+            The qualities people often describe as confidence, boldness, self-assurance and
+            charisma can become much more natural when a man is genuinely comfortable with
+            himself.
+          </p>
+          <p className="sp-p">
+            That practice changed the way I saw myself, the way I understood attraction and
+            ultimately, my relationship with my own masculinity.
+          </p>
+
+          <h3 className="sp-h3">AND I WASN&rsquo;T THE ONLY PERSON WHO HAD AN EXPERIENCE TO SHARE.</h3>
+          <div className="sp-testimonial">
+            <p className="sp-p">There&rsquo;s also Uche.</p>
+            <p className="sp-p">
+              When I asked him about his experience with the practice, he told me he had been
+              at it for approximately two to three months.
+            </p>
+            <p className="sp-p">I asked him how he would describe his certainty during that period.</p>
+            <p className="sp-p">His response?</p>
+            <p className="sp-vibe">&ldquo;Fucking sure. Like, fucking sure.&rdquo;</p>
+            <p className="sp-p">I tried to put what he was describing into words:</p>
+            <p className="sp-p">
+              &ldquo;You&rsquo;re not second-guessing yourself. There&rsquo;s no doubt.&rdquo;
+            </p>
+            <p className="sp-p">And he added:</p>
+            <p className="sp-vibe">&ldquo;I live right now.&rdquo;</p>
+            <p className="sp-attr">Uche</p>
+          </div>
+          <p className="sp-p">Different experiences. But an interesting common thread.</p>
+          <p className="sp-p">A stronger sense of certainty. Being present. Carrying yourself differently.</p>
+          <p className="sp-p">
+            These are personal experiences, not a guarantee that every man will experience the
+            same changes or that every woman will respond in a particular way.
+          </p>
+          <p className="sp-p">
+            But they reveal why I became so interested in understanding this practice and
+            putting its underlying philosophy into a practical guide.
+          </p>
+          <p className="sp-hinge">
+            I wanted other men to discover what it means to become genuinely FULL OF YOURSELF.
+          </p>
+        </div>
+      </section>
+
+      {/* ================= THE PHILOSOPHY ================= */}
+      <section className="sp-section sp-section-alt">
+        <div className="sp-wrap">
+          <p className="sp-kicker">The philosophy</p>
+          <h2 className="sp-h2">SO WHAT EXACTLY DOES IT MEAN TO BECOME FULL OF YOURSELF?</h2>
+
+          <p className="sp-p">It doesn&rsquo;t mean becoming arrogant. It doesn&rsquo;t mean believing you&rsquo;re better than everybody else. And it certainly doesn&rsquo;t mean treating women as though they&rsquo;re beneath you.</p>
+          <p className="sp-hinge">It means developing a stronger relationship with yourself.</p>
+          <ul className="sp-list">
+            <li>A man who knows his worth without needing constant external confirmation.</li>
+            <li>A man who has his own identity. A man who can stand by his convictions.</li>
+            <li>A man who can appreciate a beautiful woman without feeling intimidated by her beauty.</li>
+            <li>A man who can express his desires without becoming desperate for a particular response.</li>
+            <li>A man who can give affection without begging for affection in return.</li>
+            <li>A man who can make decisions without constantly second-guessing himself.</li>
+            <li>A man who can be generous without abandoning his standards.</li>
+          </ul>
+          <p className="sp-pull">
+            In other words, a man who is no longer looking for a woman to make him feel like a
+            complete man.
+          </p>
+          <p className="sp-p">And here&rsquo;s what makes this important.</p>
+          <p className="sp-p">
+            You could spend years trying to collect external advantages, memorise techniques and
+            perform the behaviours you believe women want, while overlooking the internal state
+            that influences how you show up in the first place.
+          </p>
+          <p className="sp-p">
+            The point isn&rsquo;t to stop building your career, improving your appearance or
+            becoming financially successful. It&rsquo;s to stop assuming those things alone will
+            make you desirable.
+          </p>
+          <p className="sp-p">You need to understand the man behind those external advantages.</p>
+          <p className="sp-p">
+            Because the real difference isn&rsquo;t always what a man possesses. It&rsquo;s also
+            the certainty with which he carries himself.
+          </p>
+          <p className="sp-p">
+            And what if you could develop that certainty through a practical approach rather
+            than spending the rest of your life trying to convince yourself to be confident?
+          </p>
+          <p className="sp-hinge">That&rsquo;s what I want to introduce you to in this book.</p>
+          <div className="sp-cta-row">
+            <Cta label="GET DESIRED MAN NOW" />
+          </div>
+        </div>
+      </section>
+
+      {/* ================= INTRODUCING THE BOOK ================= */}
+      <section className="sp-section">
+        <div className="sp-wrap">
+          <p className="sp-kicker">The book</p>
+          <h2 className="sp-h2">INTRODUCING: DESIRED MAN</h2>
+
+          <img
+            className="sp-book"
+            src={INTRO_IMG}
+            alt="DESIRED MAN book mockup"
+            loading="lazy"
+            decoding="async"
+          />
+
+          <p className="sp-book-title" style={{ margin: '10px 0 8px' }}>HOW TO BECOME THE MAN WHO GETS MORE OUT OF HER WHILE DOING LESS</p>
+          <p className="sp-p">
+            DESIRED MAN takes you beyond simply being told to &ldquo;be confident.&rdquo;
+          </p>
+          <p className="sp-p">
+            It introduces you to the underlying philosophy and practical process of developing
+            that internal state of self-assurance, so you can become genuinely comfortable with
+            yourself and experience the confidence, certainty and presence that can make a man
+            attractive.
+          </p>
+
+          <p className="sp-hinge">Inside, you&rsquo;ll discover:</p>
+          <ul className="sp-list">
+            {DISCOVER.map((item, i) => (
+              <li key={i}>{item}</li>
+            ))}
+          </ul>
+
+          <p className="sp-p">
+            This isn&rsquo;t another book telling you to believe in yourself, stand tall or
+            repeat motivational statements in the mirror.
+          </p>
+          <p className="sp-p">
+            It&rsquo;s an introduction to a different way of approaching yourself, your
+            masculinity and your interactions with women.
+          </p>
+          <p className="sp-pull">
+            Because the objective isn&rsquo;t to spend your life performing confidence or
+            working harder to earn a woman&rsquo;s desire. It&rsquo;s to develop the kind of
+            inner certainty that makes you a more grounded and desirable man.
+          </p>
+
+          <h3 className="sp-h3">IMAGINE WHAT COULD CHANGE WHEN YOU START SHOWING UP DIFFERENTLY.</h3>
+          <p className="sp-hinge">Imagine being able to:</p>
+          <ul className="sp-list">
+            {IMAGINE.map((item, i) => (
+              <li key={i}>{item}</li>
+            ))}
+          </ul>
+          <p className="sp-p">
+            And as you begin to carry yourself differently, you may find yourself experiencing
+            more positive interactions with women.
+          </p>
+          <ul className="sp-list">
+            <li>More ease in conversations. More comfort expressing interest.</li>
+            <li>More opportunities for mutual attraction.</li>
+            <li>More confidence in assessing whether a woman is genuinely compatible with you.</li>
+            <li>And, where the attraction is mutual, the possibility of experiencing more reciprocal affection, attention and effort.</li>
+          </ul>
+          <p className="sp-p">
+            Most importantly, imagine being able to enjoy a woman&rsquo;s affection without
+            becoming dependent on it for your sense of worth.
+          </p>
+          <ul className="sp-list">
+            <li>You can want her without desperately needing her.</li>
+            <li>You can appreciate her without putting her above yourself.</li>
+            <li>You can give without feeling used. You can love without losing yourself.</li>
+          </ul>
+          <p className="sp-hinge">
+            And you can begin working towards that through the practical approach introduced in
+            DESIRED MAN.
+          </p>
+          <div className="sp-cta-row">
+            <Cta label="I WANT MY COPY" />
+          </div>
+        </div>
+      </section>
+
+      {/* ================= WHY THIS IS WORTH YOUR ATTENTION ================= */}
+      <section className="sp-section sp-section-alt">
+        <div className="sp-wrap">
+          <p className="sp-kicker">The value</p>
+          <h2 className="sp-h2">WHY THIS IS WORTH YOUR ATTENTION</h2>
+
+          <p className="sp-hinge">
+            Think about how much time you&rsquo;ve probably spent trying to figure out what
+            makes a man attractive to women.
+          </p>
+          <p className="sp-p">
+            The books you&rsquo;ve read. The videos you&rsquo;ve watched. The advice you&rsquo;ve
+            collected. The techniques you&rsquo;ve tried. The money you&rsquo;ve spent trying to
+            improve your appearance, lifestyle and overall appeal.
+          </p>
+          <p className="sp-p">And there&rsquo;s nothing wrong with wanting to improve yourself.</p>
+          <p className="sp-p">
+            But how much of that effort has actually helped you develop the kind of natural
+            confidence and certainty we&rsquo;ve been talking about?
+          </p>
+          <p className="sp-p">
+            How much has helped you become genuinely comfortable around women, without
+            constantly worrying about what they think of you or feeling the need to prove
+            yourself?
+          </p>
+          <p className="sp-p">
+            Because you can spend years collecting advice about confidence without understanding
+            how to develop the state you&rsquo;re trying so hard to achieve.
+          </p>
+          <p className="sp-hinge">That&rsquo;s why this discovery is worth paying attention to.</p>
+          <p className="sp-p">
+            You&rsquo;re not simply getting another collection of motivational ideas.
+          </p>
+          <p className="sp-p">
+            You&rsquo;re getting access to an unusual practical approach, introduced to me by a
+            man whose experience with women led him to understand something I hadn&rsquo;t
+            discovered through all my previous attempts.
+          </p>
+          <ul className="sp-list">
+            <li>One practice. A different way of approaching yourself.</li>
+            <li>A practical mechanism for developing the internal assurance behind the confidence, ease and presence you&rsquo;ve been trying to cultivate.</li>
+          </ul>
+          <p className="sp-p">
+            And consider what that could mean beyond your next date or your next interaction
+            with a woman.
+          </p>
+          <p className="sp-p">
+            Imagine no longer having to fight yourself every time you meet someone you&rsquo;re
+            attracted to. Imagine being able to express yourself without constantly monitoring
+            her reaction. Imagine carrying that same certainty into your decisions, your work
+            and your life.
+          </p>
+          <p className="sp-p">
+            You don&rsquo;t have to wait until you&rsquo;ve become richer, more successful or more
+            accomplished before you begin working on this part of yourself. You can start now.
+          </p>
+          <p className="sp-hinge">I noticed my first changes within three days of putting the practice into action.</p>
+          <p className="sp-p">
+            That doesn&rsquo;t mean I&rsquo;ll promise you the exact same timeline. But you can
+            begin implementing the principles immediately and observe what changes in how you
+            carry yourself, respond to situations and interact with people.
+          </p>
+          <p className="sp-hinge">That&rsquo;s why I put this book together.</p>
+          <p className="sp-p">Not to give you another collection of theories about women.</p>
+          <p className="sp-pull">But to show you how to become a man who is genuinely FULL OF HIMSELF.</p>
+          <ul className="sp-list">
+            <li>A man whose sense of worth doesn&rsquo;t depend on how much attention, affection or approval a woman gives him.</li>
+            <li>A man who doesn&rsquo;t have to sacrifice his self-respect to secure a woman&rsquo;s interest.</li>
+            <li>A man who brings his own confidence, identity and presence into the relationship.</li>
+            <li>A man who has the leverage of being desirable.</li>
+          </ul>
+          <div className="sp-cta-row">
+            <Cta label="GET THE BOOK NOW" />
+          </div>
+        </div>
+      </section>
+
+      {/* ================= BONUS ================= */}
+      <section className="sp-section">
+        <div className="sp-wrap">
+          <p className="sp-kicker">Your free bonus</p>
+          <h2 className="sp-h2">YOUR FREE BONUS: THE 7-DAY FULL OF YOURSELF CHALLENGE</h2>
+
+          <div className="sp-bonus">
+            <p className="sp-bonus-tag">FREE BONUS</p>
+            <p className="sp-bonus-title">The 7-Day Full of Yourself Challenge</p>
+            <p className="sp-bonus-value">Included free with your purchase</p>
+            <p className="sp-pull" style={{ marginTop: 0 }}>
+              Don&rsquo;t just read about becoming FULL OF YOURSELF. Start putting it into
+              practice.
+            </p>
+            <p className="sp-p">
+              I don&rsquo;t want you to buy this book, read it, feel inspired for a few minutes
+              and then return to exactly the same habits.
+            </p>
+            <p className="sp-p">
+              That&rsquo;s why your purchase includes FREE access to the 7-Day Full of Yourself
+              Challenge.
+            </p>
+            <p className="sp-p">
+              It&rsquo;s a self-paced implementation programme designed to help you take the
+              principles in DESIRED MAN beyond reading and begin applying them in your everyday
+              life.
+            </p>
+            <p className="sp-p">
+              Over the seven days, you&rsquo;ll have an opportunity to practise the ideas, pay
+              attention to how you show up and build consistency in your approach.
+            </p>
+            <ul className="sp-list">
+              <li>This isn&rsquo;t a cohort. You don&rsquo;t have to wait for a particular start date.</li>
+              <li>You begin on your own, at your own pace, and work through the challenge yourself.</li>
+            </ul>
+            <p className="sp-p sp-strong">Your bonus is included FREE when you purchase DESIRED MAN.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= GUARANTEE ================= */}
+      <section className="sp-section sp-section-alt">
+        <div className="sp-wrap">
+          <p className="sp-kicker">Zero risk</p>
+          <h2 className="sp-h2">WHAT IF YOU COMPLETE THE CHALLENGE AND DON&rsquo;T EXPERIENCE A TANGIBLE BENEFIT?</h2>
+
+          <p className="sp-p">I understand that buying another book can feel like taking another chance.</p>
+          <ul className="sp-list">
+            <li>Perhaps you&rsquo;ve bought books before. Perhaps you&rsquo;ve watched countless videos and courses.</li>
+            <li>Perhaps you&rsquo;ve been promised transformation before, only to find yourself back where you started.</li>
+          </ul>
+          <p className="sp-p">
+            I don&rsquo;t want you to purchase DESIRED MAN and leave it sitting unread on your
+            phone. I want you to read it and put the principles into practice.
+          </p>
+          <p className="sp-hinge">That&rsquo;s why I&rsquo;m backing this offer with the:</p>
+
+          <div className="sp-guarantee">
+            <p className="sp-guarantee-icon">&#10003;</p>
+            <p className="sp-guarantee-title">7-Day Put It Into Practice Guarantee</p>
+            <p className="sp-p" style={{ marginBottom: 16 }}>
+              Here&rsquo;s how it works. Purchase DESIRED MAN and get the book together with the
+              FREE 7-Day Full of Yourself Challenge.
+            </p>
+            <p className="sp-p" style={{ marginBottom: 16 }}>
+              Read the book. Genuinely complete the seven-day challenge. Put the daily
+              practices into action and give yourself an honest opportunity to experience the
+              process.
+            </p>
+            <p className="sp-p" style={{ marginBottom: 16 }}>
+              If you complete the challenge as instructed and don&rsquo;t experience a tangible
+              personal benefit, you can contact me on WhatsApp within seven days of your
+              purchase to request a full refund.
+            </p>
+            <ul className="sp-list" style={{ textAlign: 'left', maxWidth: '480px', margin: '0 auto 16px' }}>
+              <li>No need to pretend you benefited.</li>
+              <li>No need to keep a book you don&rsquo;t believe has helped you.</li>
+            </ul>
+            <p className="sp-p" style={{ marginBottom: 16 }}>
+              The condition is simple: you must genuinely complete the challenge and contact us
+              within the seven-day refund window.
+            </p>
+            <p className="sp-p" style={{ marginBottom: 0 }}>
+              I want you to approach this as an opportunity to implement something, not merely
+              another purchase.
+            </p>
+          </div>
+
+          <p className="sp-hinge" style={{ marginTop: 34 }}>
+            You get the book, the challenge and the opportunity to put the teaching into
+            practice with this guarantee behind you.
+          </p>
+        </div>
+      </section>
+
+      {/* ================= THE DECISION ================= */}
+      <section className="sp-section">
+        <div className="sp-wrap">
+          <p className="sp-kicker">The decision</p>
+          <h2 className="sp-h2">HOW MUCH LONGER WILL YOU KEEP COLLECTING ADVICE WITHOUT PUTTING A DIFFERENT APPROACH INTO PRACTICE?</h2>
+
+          <p className="sp-hinge">Think about it.</p>
+          <ul className="sp-list">
+            <li>You can continue doing what you&rsquo;ve always done. Continue trying to impress. Continue trying to prove your worth.</li>
+            <li>Continue increasing your investment and hoping it eventually translates into the affection, desire and respect you want.</li>
+          </ul>
+          <p className="sp-p">
+            Or you can begin working on the one thing that could fundamentally change the
+            position from which you approach women:
+          </p>
+          <p className="sp-pull">YOUR DESIRABILITY.</p>
+          <p className="sp-p">You don&rsquo;t need to have everything figured out before you begin.</p>
+          <ul className="sp-list">
+            <li>You don&rsquo;t need to become a millionaire first. You don&rsquo;t need to become the best-looking man in the room.</li>
+            <li>You don&rsquo;t need to pretend to be someone you&rsquo;re not.</li>
+          </ul>
+          <p className="sp-p">
+            You need to understand what it means to become FULL OF YOURSELF and discover how to
+            put that philosophy into practice.
+          </p>
+          <p className="sp-hinge">That&rsquo;s what DESIRED MAN is here to help you do.</p>
+        </div>
+      </section>
+
+      {/* ================= GET DESIRED MAN TODAY (OFFER) ================= */}
+      <section className="sp-section sp-section-alt" id="offer">
+        <div className="sp-wrap">
+          <p className="sp-kicker">Get the book</p>
+          <h2 className="sp-h2">GET DESIRED MAN TODAY</h2>
+
+          <img
+            className="sp-book"
+            src={OFFER_IMG}
+            alt="DESIRED MAN book and tablet mockup"
+            loading="lazy"
+            decoding="async"
+          />
+
+          <p className="sp-book-title" style={{ margin: '14px 0 8px' }}>DESIRED MAN</p>
+          <p className="sp-book-subtitle-hero" style={{ marginBottom: 26 }}>
+            How To Become The Man Who Gets More Out of Women While Doing Less.
+          </p>
+          <p className="sp-p">Get the complete guide and your FREE 7-Day Full of Yourself Challenge.</p>
+
+          <p className="sp-price" style={{ marginBottom: 6 }}>
+            <s className="sp-was">Regular price: {REF_PRICE}</s>
+          </p>
+          <p className="sp-price sp-price-big" style={{ marginTop: 0 }}>{PRICE}</p>
+          <p className="sp-save">YOU SAVE 50%</p>
+
+          <div className="sp-vtable">
+            <div className="sp-vtable-head">
+              <span>What&rsquo;s included</span>
+              <span>Your price</span>
+            </div>
+            <div className="sp-vtable-row">
+              <span>DESIRED MAN PDF eBook</span>
+              <span>Included</span>
+            </div>
+            <div className="sp-vtable-row">
+              <span>7-Day Full of Yourself Challenge</span>
+              <span className="sp-vtable-free">FREE</span>
+            </div>
+            <div className="sp-vtable-row">
+              <span>Instant digital access</span>
+              <span>Included</span>
+            </div>
+            <div className="sp-vtable-row">
+              <span>7-Day Put It Into Practice Guarantee</span>
+              <span>Included</span>
+            </div>
+            <div className="sp-vtable-total">
+              <span>Total to pay today</span>
+              <span>{PRICE}</span>
+            </div>
+          </div>
+
+          <p className="sp-p sp-strong" style={{ textAlign: 'center' }}>One payment. Instant access. No subscription.</p>
+
+          <div className="sp-cta-row">
+            <Cta label={`GET DESIRED MAN FOR \u20A65,850`} />
+          </div>
+          <p className="sp-reassurance">PDF eBook &middot; Instant download &middot; Secure checkout</p>
+          <TrustRow />
+
+          <p className="sp-deadline">This special price expires December 31, 2026.</p>
+
+          <p className="sp-p" style={{ marginTop: 34 }}>
+            You can spend another year making the same resolutions about becoming a better man.
+          </p>
+          <p className="sp-p">
+            Or you can use the remaining days of this year to start working on a different
+            approach.
+          </p>
+          <p className="sp-p">Don&rsquo;t just make another promise to yourself.</p>
+          <p className="sp-hinge">Start putting something into practice.</p>
+        </div>
+      </section>
+
+      {/* ================= WHAT HAPPENS AFTER YOU PAY ================= */}
+      <section className="sp-section">
+        <div className="sp-wrap">
+          <p className="sp-kicker">After checkout</p>
+          <h2 className="sp-h2">WHAT HAPPENS AFTER YOU PAY?</h2>
+
+          <div className="sp-steps">
+            <div className="sp-step">
+              <p className="sp-step-num">1</p>
+              <p className="sp-step-title">COMPLETE YOUR PURCHASE</p>
+              <p className="sp-step-body">Click the button above and complete your payment securely.</p>
+            </div>
+            <div className="sp-step">
+              <p className="sp-step-num">2</p>
+              <p className="sp-step-title">GET YOUR BOOK</p>
+              <p className="sp-step-body">Your DESIRED MAN PDF eBook will be made available for digital access after checkout.</p>
+            </div>
+            <div className="sp-step">
+              <p className="sp-step-num">3</p>
+              <p className="sp-step-title">START THE CHALLENGE</p>
+              <p className="sp-step-body">Get your FREE 7-Day Full of Yourself Challenge and begin putting the principles into practice.</p>
+            </div>
+          </div>
+
+          <p className="sp-p" style={{ marginTop: 30 }}>
+            Need help with your purchase or access? Contact us on WhatsApp with your payment
+            receipt.
+          </p>
+        </div>
+      </section>
+
+      {/* ================= FAQ ================= */}
+      <section className="sp-section sp-section-alt">
+        <div className="sp-wrap">
+          <p className="sp-kicker">Questions answered</p>
+          <h2 className="sp-h2">YOU ASKED. HERE&rsquo;S THE TRUTH.</h2>
+
+          <div className="sp-faq">
+            {FAQ.map((item, i) => (
+              <details className="sp-faq-item" key={i}>
+                <summary>{item.q}</summary>
+                <p className="sp-p">{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ================= FINAL CTA ================= */}
+      <section className="sp-section" ref={finalCtaRef}>
+        <div className="sp-wrap">
+          <p className="sp-kicker">Last step</p>
+          <h2 className="sp-h2">YOU DON&rsquo;T HAVE TO KEEP APPROACHING WOMEN FROM THE SAME LOSING POSITION.</h2>
+
+          <p className="sp-p">You now understand the difference.</p>
+          <p className="sp-p">
+            You can keep believing that the answer is always to do more, give more, spend more
+            and sacrifice more.
+          </p>
+          <p className="sp-p">
+            Or you can begin developing the leverage that comes from being a man who is
+            genuinely desirable.
+          </p>
+          <ul className="sp-list">
+            <li>A man who knows himself. A man who is comfortable in his own skin.</li>
+            <li>A man who can appreciate a woman without putting her above himself.</li>
+            <li>A man who can give without abandoning his standards.</li>
+            <li>A man who can experience genuine desire and reciprocal effort without constantly trying to earn every little expression of affection.</li>
+          </ul>
+          <p className="sp-pull">That is the man I want you to work towards becoming.</p>
+          <p className="sp-p">And that&rsquo;s why I wrote DESIRED MAN.</p>
+          <p className="sp-p">
+            Get your copy today for {PRICE} and receive the FREE 7-Day Full of Yourself
+            Challenge.
+          </p>
+          <div className="sp-cta-row">
+            <Cta label={`GET YOUR COPY NOW \u00B7 \u20A65,850`} />
+          </div>
+          <p className="sp-reassurance">PDF eBook &middot; Instant access &middot; Secure checkout</p>
+          <TrustRow />
+
+          <h3 className="sp-h3" style={{ marginTop: 56 }}>P.S.</h3>
+          <p className="sp-p">Think about the fear that brought you to this page.</p>
+          <ul className="sp-list">
+            <li>The fear of investing heavily in a woman only to discover that she doesn&rsquo;t genuinely desire you.</li>
+            <li>The fear of being taken for granted. The fear of being betrayed, disrespected or replaced.</li>
+            <li>The fear of giving your best and receiving very little in return.</li>
+          </ul>
+          <p className="sp-p">You don&rsquo;t have to pretend those fears aren&rsquo;t real.</p>
+          <p className="sp-p">
+            But you should ask yourself whether you&rsquo;re giving enough attention to the
+            thing that could change your position.
+          </p>
+          <p className="sp-pull">The leverage of being desirable.</p>
+          <p className="sp-p">
+            The man who develops that leverage doesn&rsquo;t have to approach every relationship
+            as though he must continually prove that he&rsquo;s worth choosing.
+          </p>
+          <p className="sp-p">
+            He can bring his own identity, confidence and presence into the relationship.
+          </p>
+          <p className="sp-p">
+            And he can begin experiencing the difference between constantly trying to earn
+            affection and being genuinely wanted.
+          </p>
+          <p className="sp-p">
+            Get DESIRED MAN today for {PRICE}. Your FREE 7-Day Full of Yourself Challenge is
+            included.
+          </p>
+          <p className="sp-deadline">Special price expires December 31, 2026.</p>
+          <div className="sp-cta-row">
+            <Cta label="GET DESIRED MAN NOW" />
+          </div>
+        </div>
+      </section>
+
+      <footer className="sp-footer">
+        <div className="sp-wrap">
+          <p style={{ fontWeight: 700, letterSpacing: '0.22em', color: 'var(--sp-gold)', marginBottom: 10 }}>
+            DESIRED MAN
+          </p>
+          <p style={{ marginBottom: 6 }}>How To Become The Man Who Gets More Out of Women While Doing Less.</p>
+          <p style={{ marginBottom: 6 }}>desiredman.com.ng &middot; Written by Morpheus</p>
+          <p>&copy; 2026 Desired Man. All rights reserved.</p>
+        </div>
+      </footer>
+
+      {showSticky && (
+        <div className="sp-sticky">
+          <span className="sp-sticky-price">{PRICE}</span>
+          <a
+            href={checkoutHref}
+            className="sp-sticky-btn"
+            onClick={() => trackCheckout('StickyBarCTAClick')}
+          >
+            Get Desired Man
+          </a>
+        </div>
+      )}
+    </div>
   );
 }
