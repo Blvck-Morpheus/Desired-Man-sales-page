@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 
 const PIXEL_ID = '1421327899890186';
 const NESTUGE_URL = 'https://nestuge.com/desiredman';
-const WHATSAPP_URL = '';
+const WHATSAPP_URL = 'https://wa.me/2349162379782?text=' + encodeURIComponent('Hi, I just read the Desired Man page and I have a question');
 const PRICE = '\u20A65,850';
 const REF_PRICE = '\u20A611,700';
 const BOOK_TITLE = 'DESIRED MAN';
@@ -990,8 +990,11 @@ export default function Guide() {
             </p>
             <p className="sp-p" style={{ marginBottom: 16 }}>
               If you complete the challenge as instructed and don&rsquo;t experience a tangible
-              personal benefit, you can contact me on WhatsApp within seven days of your
-              purchase to request a full refund.
+              personal benefit, you can{' '}
+              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--sp-gold)' }}>
+                contact me on WhatsApp
+              </a>{' '}
+              within seven days of your purchase to request a full refund.
             </p>
             <ul className="sp-list" style={{ textAlign: 'left', maxWidth: '480px', margin: '0 auto 16px' }}>
               <li>No need to pretend you benefited.</li>
@@ -1143,8 +1146,11 @@ export default function Guide() {
           </div>
 
           <p className="sp-p" style={{ marginTop: 30 }}>
-            Need help with your purchase or access? Contact us on WhatsApp with your payment
-            receipt.
+            Need help with your purchase or access?{' '}
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--sp-gold)' }}>
+              Contact us on WhatsApp
+            </a>{' '}
+            with your payment receipt.
           </p>
         </div>
       </section>
