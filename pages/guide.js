@@ -1046,6 +1046,74 @@ export default function Guide() {
         </div>
       </section>
 
+      {/* ================= THE BRIDGE: WHY A BOOK, WHY THIS PRICE, WHY NOW ================= */}
+      <section className="sp-section">
+        <div className="sp-wrap">
+          <p className="sp-kicker">Before you decide</p>
+          <h2 className="sp-h2">WHY A BOOK? WHY THIS PRICE? WHY NOW?</h2>
+
+          <p className="sp-hinge">Let me be honest with you about all three.</p>
+
+          <h3 className="sp-h3">Why a book?</h3>
+          <p className="sp-p">
+            Because what you need is not twelve hours of video you will never finish, another
+            course login you will abandon, or a motivational speech that fades by morning.
+          </p>
+          <p className="sp-p">
+            You need an understanding you can read in one sitting and a practice you can begin
+            the same day.
+          </p>
+          <p className="sp-p">
+            A book you can return to whenever you need it. On your phone. In your quiet moments.
+            Before a difficult decision. After a painful experience.
+          </p>
+          <p className="sp-p">
+            The heart of DESIRED MAN is a practice. And a practice does not need a cinematic
+            production. It needs to be understood clearly and applied consistently.
+          </p>
+
+          <h3 className="sp-h3">Why this price?</h3>
+          <p className="sp-hinge">
+            Because I wanted it to be cheap enough to be an easy decision, and expensive enough
+            that you take it seriously.
+          </p>
+          <p className="sp-p">
+            Think about what the problem itself has already cost you.
+          </p>
+          <p className="sp-p">
+            One date that led nowhere. One gift given to buy affection. One month of
+            over-investing in someone who never met you halfway.
+          </p>
+          <p className="sp-p">
+            Most men have already spent far more than {PRICE} learning this lesson the hard
+            way. They just never got anything back for it.
+          </p>
+          <p className="sp-pull">
+            {PRICE} is not the cost of the book. It is the cost of finally understanding the
+            game you have been losing.
+          </p>
+
+          <h3 className="sp-h3">Why now?</h3>
+          <p className="sp-p">
+            Because of the season. This is my Christmas bonus to you, a compliment of the
+            season from a brother to another brother. {REF_PRICE} slashed to {PRICE}, with the
+            7-Day Challenge included free.
+          </p>
+          <p className="sp-p">
+            And because the deadline is real. When December ends, the bonus price ends with it.
+          </p>
+          <p className="sp-p">
+            But more than that: because another year of the same pattern is the most expensive
+            option on this page. You have already paid for it in time, money and self-respect.
+            You do not need another year of proof that doing more does not work.
+          </p>
+          <p className="sp-hinge">
+            The information will still be here in January. The question is whether you will be
+            any different.
+          </p>
+        </div>
+      </section>
+
       {/* ================= GET DESIRED MAN TODAY (OFFER) ================= */}
       <section className="sp-section sp-section-alt" id="offer">
         <div className="sp-wrap">
