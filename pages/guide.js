@@ -43,7 +43,8 @@ const REASONS = [
       'Before long, your happiness and sense of direction become heavily dependent on how things are going with her.',
       'You begin to sacrifice parts of yourself just to keep the relationship comfortable.',
       'And the more you abandon your own life, the more difficult it becomes to maintain a healthy sense of independence.'
-    ]
+    ],
+    echo: 'You check her mood before you decide what kind of day you\u2019re going to have.'
   },
   {
     title: 'YOU DON\u2019T UNDERSTAND WOMEN, ATTRACTION AND WHAT YOU\u2019RE ACTUALLY GETTING INTO.',
@@ -53,7 +54,8 @@ const REASONS = [
       'You don\u2019t pay enough attention to consistency, compatibility or the way she treats people.',
       'You assume that because she\u2019s beautiful, affectionate or interested in you, she\u2019s automatically someone worth investing heavily in.',
       'And sometimes, you discover important things only after you\u2019ve already committed a significant amount of time, money and emotion.'
-    ]
+    ],
+    echo: 'You found out who she really was only after you had already paid for the answer.'
   },
   {
     title: 'YOUR LOW SELF-ESTEEM MAKES YOU ACCEPT LESS THAN YOU DESERVE.',
@@ -63,7 +65,8 @@ const REASONS = [
       'You may struggle to express your opinions, communicate your needs or walk away from situations that violate your standards.',
       'You begin accepting things you would advise another man never to tolerate.',
       'Not necessarily because you don\u2019t recognise the problem, but because you\u2019re afraid of what might happen if you stand up for yourself.'
-    ]
+    ],
+    echo: 'You rehearse the conversation in your head for days. Then the moment comes, and you say nothing.'
   },
   {
     title: 'YOU CANNOT SAY NO.',
@@ -72,7 +75,8 @@ const REASONS = [
       'You abandon your preferences to avoid disappointing her.',
       'You may call it being a good man, but generosity without boundaries can gradually become self-abandonment.',
       'A healthy relationship should leave room for both people to have preferences, boundaries and individual needs.'
-    ]
+    ],
+    echo: 'Your account balance knows the word yes better than you do.'
   },
   {
     title: 'YOU WANT TO BE LOVED SO BADLY THAT YOU FORGET THE IMPORTANCE OF RESPECT.',
@@ -81,7 +85,8 @@ const REASONS = [
       'You tolerate disrespect because you don\u2019t want to lose her. You avoid difficult conversations because you\u2019re afraid she might become upset.',
       'You constantly try to keep her happy, even when it means suppressing your own feelings.',
       'You begin measuring the success of the relationship by whether she\u2019s pleased with you, rather than whether the relationship is healthy and mutually fulfilling.'
-    ]
+    ],
+    echo: 'You laughed it off in front of everyone. It stayed with you for weeks.'
   },
   {
     title: 'YOU THINK MONEY AND MATERIAL THINGS ARE ENOUGH.',
@@ -90,7 +95,8 @@ const REASONS = [
       'So you keep spending. You buy gifts, pay bills, organise outings and provide comfort.',
       'And while these things can be meaningful expressions of love, they don\u2019t automatically create romantic or sexual attraction.',
       'You can be financially valuable to someone\u2019s life without necessarily being the man she genuinely desires.'
-    ]
+    ],
+    echo: 'The gifts kept getting bigger. The warmth didn\u2019t.'
   },
   {
     title: 'YOU DON\u2019T UNDERSTAND THE IMPORTANCE OF BEING DESIRABLE.',
@@ -100,7 +106,8 @@ const REASONS = [
       'But you pay very little attention to the internal qualities that influence how you carry yourself.',
       'Your confidence. Your certainty. Your identity. Your ability to express yourself without constantly seeking approval. Your comfort with who you are.',
       'And until you begin to understand this dimension of attraction, you may continue trying to improve your position through external investment alone.'
-    ]
+    ],
+    echo: 'She appreciates everything you do. Some part of you already senses it isn\u2019t the same thing.'
   }
 ];
 
@@ -504,6 +511,7 @@ export default function Guide() {
                 {r.paras.map((p, j) => (
                   <p className="sp-p" key={j}>{p}</p>
                 ))}
+                {r.echo && <p className="sp-echo">{r.echo}</p>}
               </div>
             ))}
           </div>
@@ -1012,6 +1020,12 @@ export default function Guide() {
               The condition is simple: you must genuinely complete the challenge and contact us
               within the seven-day refund window.
             </p>
+            <ul className="sp-gcheck">
+              <li>Full refund within the seven-day window if you complete the challenge and feel no tangible benefit.</li>
+              <li>No complicated process. One WhatsApp message and it&rsquo;s done.</li>
+              <li>Instant access to the book and the challenge the moment payment is confirmed.</li>
+              <li>Secure checkout through Nestuge.</li>
+            </ul>
             <p className="sp-p" style={{ marginBottom: 0 }}>
               I want you to approach this as an opportunity to implement something, not merely
               another purchase.
@@ -1232,8 +1246,48 @@ export default function Guide() {
         </div>
       </section>
 
-      {/* ================= FAQ ================= */}
+      {/* ================= THE AUTHOR ================= */}
       <section className="sp-section sp-section-alt">
+        <div className="sp-wrap">
+          <p className="sp-kicker">The man behind the pen name</p>
+          <h2 className="sp-h2">WHO IS MORPHEUS?</h2>
+
+          <p className="sp-p">
+            Morpheus is the pen name of a technology founder, and the number one private coach
+            in Nigeria for successful entrepreneurs who want to discover their leverage in
+            dating, relationships and marriage.
+          </p>
+          <p className="sp-p">
+            His work is simple to describe and difficult to master: showing accomplished men how
+            to stop ending up with the shorter end of the stick with women.
+          </p>
+          <p className="sp-p">
+            His education was unusual. He spent five years studying intersexual dynamics, at one
+            point taking personal coaching from an African American pimp, a man whose entire
+            understanding of women was built on what makes them give their best treatment to a
+            man, all while building technology products that are gaining real traction.
+          </p>
+          <p className="sp-p">
+            He does not perform on social media. He does not coach publicly. His clients come
+            privately, because the men he serves have reputations to protect and no interest in
+            becoming content.
+          </p>
+          <p className="sp-p">
+            DESIRED MAN is the private platform he built so that men he may never meet can
+            access the same understanding, anonymously. A place where ordinary men regain their
+            leverage with women, and begin receiving the best treatment women have to offer,
+            without having to pay for it or perform for it.
+          </p>
+          <ul className="sp-author-facts">
+            <li>Tech founder</li>
+            <li>5 years studying intersexual dynamics</li>
+            <li>Private clients, by referral</li>
+          </ul>
+        </div>
+      </section>
+
+      {/* ================= FAQ ================= */}
+      <section className="sp-section">
         <div className="sp-wrap">
           <p className="sp-kicker">Questions answered</p>
           <h2 className="sp-h2">YOU ASKED. HERE&rsquo;S THE TRUTH.</h2>
@@ -1324,6 +1378,10 @@ export default function Guide() {
           </p>
           <p style={{ marginBottom: 6 }}>How To Become The Man Who Gets More Out of Women While Doing Less.</p>
           <p style={{ marginBottom: 6 }}>desiredman.com.ng &middot; Written by Morpheus</p>
+          <p style={{ marginBottom: 6, fontSize: '0.72rem', opacity: 0.7 }}>
+            Experiences described on this page are personal accounts. Individual results vary
+            based on effort, application and personal circumstances.
+          </p>
           <p>&copy; 2026 Desired Man. All rights reserved.</p>
         </div>
       </footer>

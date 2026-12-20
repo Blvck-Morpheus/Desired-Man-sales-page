@@ -466,6 +466,64 @@ body:has(.sp-page) {
   font-size: 16px;
 }
 
+/* Visceral echo line closing each deadly reason */
+.sp-echo {
+  font-style: italic;
+  color: var(--sp-gold);
+  font-size: 1.02rem;
+  line-height: 1.55;
+  margin: 18px 0 4px;
+  padding-left: 16px;
+  border-left: 2px solid var(--sp-gold-dim);
+}
+
+/* Guarantee checklist */
+.sp-gcheck {
+  list-style: none;
+  padding: 0;
+  margin: 18px auto 20px;
+  max-width: 520px;
+  text-align: left;
+}
+
+.sp-gcheck li {
+  position: relative;
+  padding-left: 32px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+  font-size: 15px;
+  color: var(--sp-cream);
+}
+
+.sp-gcheck li::before {
+  content: '\2713';
+  position: absolute;
+  left: 4px;
+  color: var(--sp-gold);
+  font-weight: 700;
+}
+
+/* Author fact chips */
+.sp-author-facts {
+  list-style: none;
+  padding: 0;
+  margin: 26px auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 14px;
+}
+
+.sp-author-facts li {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sp-gold);
+  border: 1px solid var(--sp-gold-dim);
+  border-radius: 999px;
+  padding: 7px 16px;
+}
+
 /* ---------- Price treatment ---------- */
 
 .sp-was {
