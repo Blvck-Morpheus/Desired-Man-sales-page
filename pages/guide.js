@@ -286,6 +286,14 @@ export default function Guide() {
             <span className="sp-h1-red">LOSE</span>.
           </h1>
 
+          <video
+            className="sp-video"
+            src="/opening-video.mp4"
+            controls
+            playsInline
+            preload="metadata"
+          />
+
           <p className="sp-subhero">
             Discover the difference between being the man who keeps trying to earn her
             affection and the man she genuinely desires.
