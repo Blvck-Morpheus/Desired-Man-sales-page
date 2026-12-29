@@ -10,12 +10,12 @@ const HERO_IMG = '/Desired%20Man%20Luxury%20Book%20Mockup.png';
 const OFFER_IMG = '/Desired%20Man%20Book%20and%20Tablet%20Mockup.png';
 const BOOK_TITLE = 'DESIRED MAN';
 const BOOK_SUBTITLE = 'How To Become The Man Who Gets More Out of Women While Doing Less.';
-const LAUNCH_DEADLINE = new Date('2027-01-01T00:00:00+01:00').getTime();
-const LAUNCH_PRICE = '₦10,999';
-const REGULAR_PRICE = '₦25,000';
-const SAVINGS = '₦14,001';
-const LAUNCH_PRICE_VALUE = 10999;
-const REGULAR_PRICE_VALUE = 25000;
+const LAUNCH_DEADLINE = new Date('2027-01-17T00:00:00+01:00').getTime();
+const LAUNCH_PRICE = '₦10,499.5';
+const REGULAR_PRICE = '₦20,999';
+const SAVINGS = '50%';
+const LAUNCH_PRICE_VALUE = 10499.5;
+const REGULAR_PRICE_VALUE = 20999;
 
 const pixelScript = `!function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -241,7 +241,7 @@ export default function BetterSexLetter({ serverNow }) {
 
       <div className="ol-dealbar">
         <BoltIcon />
-        <span>{expired ? 'Launch offer ended' : 'Launch offer ends in'}</span>
+        <span>{expired ? 'New Year offer ended' : 'New Year offer ends in'}</span>
         <strong>{countdownText}</strong>
       </div>
 
@@ -278,9 +278,10 @@ export default function BetterSexLetter({ serverNow }) {
             <p className="ol-hero-price">
               {!expired && <s>{REGULAR_PRICE}</s>}
               <strong>{currentPrice}</strong>
+              {!expired && <span className="ol-save-pill">Save {SAVINGS}</span>}
             </p>
             <Cta trackingLabel="HeroProductCTA" />
-            <p className="ol-reassurance">PDF eBook · Instant digital access</p>
+            <p className="ol-reassurance">PDF eBook · One-time payment · Instant digital access</p>
             <div className="ol-trust-row">
               <span>Secure checkout</span>
               <span>10-day practice guarantee</span>
@@ -299,6 +300,26 @@ export default function BetterSexLetter({ serverNow }) {
       </header>
 
       <main id="letter">
+        <section className="ol-section ol-proof-early">
+          <div className="ol-wrap">
+            <p className="ol-kicker">Private proof</p>
+            <h2>THIS IS THE KIND OF SHIFT I MEAN</h2>
+            <div className="ol-letter">
+              <p>I&apos;m sharing these private exchanges not to promise that every woman will respond in a particular way, but to show you the shift that can happen when desire, affection and investment begin flowing back towards you.</p>
+            </div>
+            <div className="ol-proof-screenshots">
+              <figure>
+                <img src="/desired-man-proof-1.jpg" alt="Private WhatsApp exchange showing affection and initiative" loading="eager" />
+                <figcaption>Personal experience · shared privately</figcaption>
+              </figure>
+              <figure>
+                <img src="/desired-man-proof-2.jpg" alt="Private WhatsApp exchange showing affection, care and sexual interest" loading="eager" />
+                <figcaption>Personal experience · individual results vary</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
         <section className="ol-section ol-letter-intro">
           <div className="ol-wrap ol-letter">
             <p className="ol-letter-meta">
@@ -406,18 +427,7 @@ export default function BetterSexLetter({ serverNow }) {
 
             <div className="ol-letter">
               <p>And over time, I began experiencing the kind of attention, affection and initiative I used to wonder whether men like me could inspire.</p>
-              <p>I&apos;m sharing these private exchanges not to promise that every woman will respond in a particular way, but to show you the shift that can happen when desire and investment begin flowing back towards you.</p>
-            </div>
-
-            <div className="ol-proof-screenshots">
-              <figure>
-                <img src="/desired-man-proof-1.jpg" alt="Private WhatsApp exchange showing affection and initiative" loading="lazy" />
-                <figcaption>Personal experience · shared privately</figcaption>
-              </figure>
-              <figure>
-                <img src="/desired-man-proof-2.jpg" alt="Private WhatsApp exchange showing affection, care and sexual interest" loading="lazy" />
-                <figcaption>Personal experience · individual results vary</figcaption>
-              </figure>
+              <p>The private exchanges you saw near the beginning of this letter are examples of that shift. I&apos;m sharing them not to promise that every woman will respond in a particular way, but to show you what can happen when desire and investment begin flowing back towards you.</p>
             </div>
 
             <div className="ol-testimonial">
@@ -691,15 +701,15 @@ export default function BetterSexLetter({ serverNow }) {
         {!expired && (
           <section className="ol-section ol-red-band">
             <div className="ol-wrap ol-letter">
-              <p className="ol-kicker ol-kicker-light">Launch deadline</p>
-              <h2>THIS LAUNCH OFFER ENDS DECEMBER 31ST!</h2>
-              <p>Right now, you can get your copy of <strong>DESIRED MAN for just ₦10,999.</strong></p>
-              <p>But this is a special launch price for the current release of DESIRED MAN, and it ends when the launch period closes on December 31st.</p>
-              <p>From <strong>January 1st, 2027</strong>, the price goes up to <strong>₦25,000</strong>.</p>
-              <p>That means you have until December 31st to get DESIRED MAN at the launch price and save <strong>₦14,001</strong>.</p>
-              <p>After that, the launch offer is gone.</p>
+              <p className="ol-kicker ol-kicker-light">New Year deadline</p>
+              <h2>THIS NEW YEAR RESOLUTION OFFER ENDS JANUARY 16TH!</h2>
+              <p>Right now, you can get your copy of <strong>DESIRED MAN for a one-time payment of ₦10,499.5.</strong></p>
+              <p>But this is a special New Year resolution package, and the 50% discount closes on my birthday, January 16th.</p>
+              <p>From <strong>January 17th, 2027</strong>, the price goes up to <strong>₦20,999</strong>.</p>
+              <p>That means you have until January 16th to get DESIRED MAN at the New Year resolution price and save <strong>50%</strong>.</p>
+              <p>After that, the New Year offer is gone.</p>
               <p>So if you&apos;ve been thinking about understanding your sexual desirability, developing yourself and learning how to build relationships where desire and investment go both ways, this is the time to get started.</p>
-              <p className="ol-strong-line">Don&apos;t wait until January 1st to wish you had taken advantage of the launch price.</p>
+              <p className="ol-strong-line">Don&apos;t wait until January 17th to wish you had taken advantage of the New Year resolution price.</p>
             </div>
           </section>
         )}
@@ -714,25 +724,27 @@ export default function BetterSexLetter({ serverNow }) {
               <p>And yet, none of these things can guarantee genuine sexual desire.</p>
               <p>Now imagine having a better understanding of what contributes to your sexual desirability and how to develop yourself in that area.</p>
               <p>That&apos;s what DESIRED MAN is designed to help you explore.</p>
-              {!expired && <p>The price from January 1st, 2027 will be <strong>₦25,000</strong>.</p>}
-              {!expired && <p>But because we&apos;re currently offering it at a special launch price, you can get the complete guide, together with the <strong>7-Day Full of Yourself Challenge</strong>, for just:</p>}
-              {expired && <p>The launch offer has ended, but you can still get the complete guide, together with the <strong>7-Day Full of Yourself Challenge</strong>, for:</p>}
+              {!expired && <p>The price from January 17th, 2027 will be <strong>₦20,999</strong>.</p>}
+              {!expired && <p>But because we&apos;re currently offering it as a New Year resolution package, you can get the complete guide, together with the <strong>7-Day Full of Yourself Challenge</strong>, for just:</p>}
+              {expired && <p>The New Year resolution offer has ended, but you can still get the complete guide, together with the <strong>7-Day Full of Yourself Challenge</strong>, for:</p>}
             </div>
 
             <div className="ol-price-card">
               {!expired && <s>{REGULAR_PRICE}</s>}
               <strong>{currentPrice}</strong>
               {!expired && <span>Save {SAVINGS}</span>}
-              {expired && <span>Launch offer ended December 31st, 2026</span>}
+              {expired && <span>New Year offer ended January 16th, 2027</span>}
             </div>
 
+            <p className="ol-letter-p ol-center"><strong>One-time payment.</strong> Instant access. No subscription.</p>
+
             <div className="ol-letter">
-              {!expired && <p>That&apos;s a saving of <strong>₦14,001</strong>.</p>}
-              {!expired && <p>And remember, this launch price is only available until December 31st, 2026.</p>}
-              {!expired && <p>From January 1st, the price becomes ₦25,000.</p>}
+              {!expired && <p>That&apos;s a saving of <strong>50%</strong>.</p>}
+              {!expired && <p>And remember, this New Year resolution price is only available until January 16th, 2027.</p>}
+              {!expired && <p>From January 17th, the price becomes ₦20,999.</p>}
               <p>You also get my <strong>10-Day Put It Into Practice Guarantee</strong>, so you have the opportunity to apply what you&apos;ve learned and request a refund if you meet the stated conditions and aren&apos;t satisfied.</p>
-              {!expired && <p className="ol-strong-line">You can spend ₦10,999 today to start understanding something that could change how you approach your sexual desirability.</p>}
-              {expired && <p className="ol-strong-line">You can invest ₦25,000 today to start understanding something that could change how you approach your sexual desirability.</p>}
+              {!expired && <p className="ol-strong-line">You can spend ₦10,499.5 today to start understanding something that could change how you approach your sexual desirability.</p>}
+              {expired && <p className="ol-strong-line">You can invest ₦20,999 today to start understanding something that could change how you approach your sexual desirability.</p>}
               <p>The decision is yours.</p>
             </div>
 
@@ -790,8 +802,8 @@ export default function BetterSexLetter({ serverNow }) {
             <p className="ol-strong-line">You can be a responsible Christian man and still want to be a man a woman genuinely desires.</p>
             <p>That&apos;s what DESIRED MAN is about.</p>
             <p>For just <strong>{currentPrice}</strong>, you get the practical guide, the 7-Day Full of Yourself Challenge and the protection of the 10-Day Put It Into Practice Guarantee.</p>
-            {!expired && <p>But remember, this launch offer ends on <strong>December 31st, 2026</strong>.</p>}
-            {!expired && <p>On January 1st, the price becomes ₦25,000.</p>}
+            {!expired && <p>But remember, this New Year resolution offer ends on <strong>January 16th, 2027</strong>.</p>}
+            {!expired && <p>On January 17th, the price becomes ₦20,999.</p>}
             <p>Don&apos;t keep postponing something you&apos;ve been meaning to understand.</p>
             <div className="ol-inline-cta">
               <Cta trackingLabel="ClosingCTA" />
@@ -801,10 +813,10 @@ export default function BetterSexLetter({ serverNow }) {
 
         <section className="ol-section ol-white ol-ps-section">
           <div className="ol-wrap ol-letter">
-            {!expired && <p><strong>P.S.</strong> Remember, DESIRED MAN is currently available for just <strong>₦10,999</strong>. From January 1st, 2027, the price increases to ₦25,000. Get your copy before the launch offer expires on December 31st and save ₦14,001.</p>}
-            {expired && <p><strong>P.S.</strong> The December launch offer has ended, but you can still get DESIRED MAN today together with the 7-Day Full of Yourself Challenge.</p>}
+            {!expired && <p><strong>P.S.</strong> Remember, DESIRED MAN is currently available for just <strong>₦10,499.5</strong>. From January 17th, 2027, the price increases to ₦20,999. Get your copy before the New Year resolution offer expires on January 16th and save 50%.</p>}
+            {expired && <p><strong>P.S.</strong> The New Year resolution offer has ended, but you can still get DESIRED MAN today together with the 7-Day Full of Yourself Challenge.</p>}
             <p><strong>P.P.S.</strong> Still unsure? You&apos;re covered by my <strong>10-Day Put It Into Practice Guarantee</strong>. Complete the 7-Day Full of Yourself Challenge, genuinely apply the principles and, if you don&apos;t experience tangible benefits, you have until the end of the 10-day period to request a refund under the guarantee terms.</p>
-            <p><strong>Click here to get DESIRED MAN for {currentPrice}{!expired && ' before the launch offer expires'}.</strong></p>
+            <p><strong>Click here to get DESIRED MAN for {currentPrice}{!expired && ' before the New Year offer expires'}.</strong></p>
             <div className="ol-inline-cta">
               <Cta trackingLabel="PostscriptCTA" />
             </div>

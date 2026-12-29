@@ -1387,3 +1387,71 @@ body:has(.sp-page) {
   text-align: center;
   max-width: 46ch;
 }
+
+/* Private proof screenshots */
+.sp-proof-section {
+  padding-top: 54px;
+}
+
+.sp-proof-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin: 34px auto 0;
+  max-width: 760px;
+}
+
+.sp-proof-grid figure {
+  margin: 0;
+  text-align: center;
+}
+
+.sp-proof-grid img {
+  display: block;
+  width: 100%;
+  max-width: 370px;
+  margin: 0 auto;
+  border-radius: 16px;
+  border: 1px solid var(--sp-border);
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.34);
+}
+
+.sp-proof-grid figcaption {
+  margin-top: 10px;
+  color: var(--sp-muted);
+  font-size: 0.78rem;
+  font-style: italic;
+}
+
+.sp-save-inline {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 4px 10px;
+  border: 1px solid #c0392b;
+  border-radius: 999px;
+  background: rgba(192, 57, 43, 0.14);
+  color: #e05a4e;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+@media (min-width: 720px) {
+  .sp-proof-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .sp-proof-grid img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .sp-save-inline {
+    margin-left: 6px;
+    letter-spacing: 0.08em;
+  }
+}

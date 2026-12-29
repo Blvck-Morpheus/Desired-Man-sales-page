@@ -1806,3 +1806,34 @@ body:has(.ol-page) {
   letter-spacing: -0.025em;
   word-spacing: 0.09em;
 }
+
+.ol-center {
+  text-align: center;
+}
+
+.ol-save-pill {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: #e72432;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+.ol-proof-early {
+  padding-top: 44px;
+  background: #ffffff;
+}
+
+@media (max-width: 520px) {
+  .ol-save-pill {
+    display: block;
+    width: max-content;
+    margin: 10px auto 0;
+  }
+}

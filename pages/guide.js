@@ -5,12 +5,12 @@ import { useEffect, useRef, useState } from 'react';
 const PIXEL_ID = '1421327899890186';
 const NESTUGE_URL = 'https://nestuge.com/desiredman';
 const WHATSAPP_URL = 'https://wa.me/2349162379782?text=' + encodeURIComponent('Hi, I just read the Desired Man page and I have a question');
-const LAUNCH_PRICE = '\u20A610,999';
-const REGULAR_PRICE = '\u20A625,000';
-const SAVINGS = '\u20A614,001';
-const LAUNCH_PRICE_VALUE = 10999;
-const REGULAR_PRICE_VALUE = 25000;
-const LAUNCH_DEADLINE = new Date('2027-01-01T00:00:00+01:00').getTime();
+const LAUNCH_PRICE = '\u20A610,499.5';
+const REGULAR_PRICE = '\u20A620,999';
+const SAVINGS = '50%';
+const LAUNCH_PRICE_VALUE = 10499.5;
+const REGULAR_PRICE_VALUE = 20999;
+const LAUNCH_DEADLINE = new Date('2027-01-17T00:00:00+01:00').getTime();
 const BOOK_TITLE = 'DESIRED MAN';
 const HEADLINE = '7 DEADLY REASONS WHY MEN LOSE HEAVILY WITH WOMEN, AND HOW TO BECOME THE MAN SHE DOESN\u2019T WANT TO LOSE.';
 const PROMISE = 'Uncover what you\u2019ve been missing about women, attraction and the kind of man who gets more affection, respect and consideration without constantly having to prove his worth, overgive or sacrifice himself to keep her interested.';
@@ -357,11 +357,12 @@ export default function Guide({ serverNow }) {
               <p className="sp-book-subtitle-hero">How To Become The Man Who Gets More Out of Women While Doing Less.</p>
               <p className="sp-price">
                 {!expired && <s className="sp-was">{REF_PRICE}</s>} {PRICE}
+                {!expired && <span className="sp-save-inline">Save {SAVINGS}</span>}
               </p>
               <div className="sp-cta-row">
                 <Cta label="GET DESIRED MAN NOW" />
               </div>
-              <p className="sp-reassurance">PDF eBook &middot; Instant digital access</p>
+              <p className="sp-reassurance">PDF eBook &middot; One-time payment &middot; Instant digital access</p>
               <TrustRow />
             </div>
             <div className="sp-hero-visual">
@@ -374,6 +375,27 @@ export default function Guide({ serverNow }) {
           </div>
         </div>
       </header>
+
+      {/* ================= PRIVATE PROOF ================= */}
+      <section className="sp-section sp-proof-section">
+        <div className="sp-wrap">
+          <p className="sp-kicker">Private proof</p>
+          <h2 className="sp-h2">THIS IS THE KIND OF SHIFT I MEAN</h2>
+          <p className="sp-p">
+            I&rsquo;m sharing these private exchanges not to promise that every woman will respond in a particular way, but to show you the shift that can happen when desire, affection and investment begin flowing back towards you.
+          </p>
+          <div className="sp-proof-grid">
+            <figure>
+              <img src="/desired-man-proof-1.jpg" alt="Private WhatsApp exchange showing affection and initiative" loading="eager" />
+              <figcaption>Personal experience · shared privately</figcaption>
+            </figure>
+            <figure>
+              <img src="/desired-man-proof-2.jpg" alt="Private WhatsApp exchange showing affection, care and sexual interest" loading="eager" />
+              <figcaption>Personal experience · individual results vary</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
 
       {/* ================= THE FEAR ================= */}
       <section className="sp-section">
@@ -1158,17 +1180,15 @@ export default function Guide({ serverNow }) {
           {!expired ? (
             <>
               <p className="sp-p">
-                Because of the season. This is my Christmas bonus to you, a compliment of the
-                season from a brother to another brother. {REF_PRICE} slashed to {PRICE}, with the
-                7-Day Challenge included free.
+                Because this is a New Year resolution package. Instead of simply promising yourself that next year will be different, you can begin the year understanding what has been keeping you stuck. {REF_PRICE} slashed to {PRICE}, with the 7-Day Challenge included free.
               </p>
               <p className="sp-p">
-                And because the deadline is real. When December ends, the bonus price ends with it.
+                And because the deadline is real. The 50% discount closes on my birthday, January 16th.
               </p>
             </>
           ) : (
             <p className="sp-p">
-              The December launch offer has ended, but the real cost is still another year of
+              The New Year resolution offer ended on January 16th, but the real cost is still another year of
               repeating the same pattern. DESIRED MAN is now available at its regular price of {PRICE},
               with the 7-Day Challenge included.
             </p>
@@ -1213,11 +1233,11 @@ export default function Guide({ serverNow }) {
           <p className="sp-price sp-price-big" style={{ marginTop: 0 }}>{PRICE}</p>
           {!expired ? (
             <>
-              <p className="sp-save">XMAS BONUS &middot; YOU SAVE {SAVINGS}</p>
-              <p className="sp-xmas-note">A compliment of the season, from a brother to another brother.</p>
+              <p className="sp-save">NEW YEAR RESOLUTION PACKAGE &middot; YOU SAVE {SAVINGS}</p>
+              <p className="sp-xmas-note">50% off until my birthday, January 16th.</p>
             </>
           ) : (
-            <p className="sp-save">LAUNCH OFFER ENDED DECEMBER 31, 2026</p>
+            <p className="sp-save">NEW YEAR OFFER ENDED JANUARY 16, 2027</p>
           )}
 
           <div className="sp-vtable">
@@ -1247,15 +1267,15 @@ export default function Guide({ serverNow }) {
             </div>
           </div>
 
-          <p className="sp-p sp-strong" style={{ textAlign: 'center' }}>One payment. Instant access. No subscription.</p>
+          <p className="sp-p sp-strong" style={{ textAlign: 'center' }}>One-time payment. Instant access. No subscription.</p>
 
           <div className="sp-cta-row">
             <Cta label={`GET DESIRED MAN FOR ${PRICE}`} />
           </div>
-          <p className="sp-reassurance">PDF eBook &middot; Instant download &middot; Secure checkout</p>
+          <p className="sp-reassurance">PDF eBook &middot; One-time payment &middot; Instant download &middot; Secure checkout</p>
           <TrustRow />
 
-          <p className="sp-deadline">{expired ? 'The December launch offer has ended.' : 'This special price expires December 31, 2026.'}</p>
+          <p className="sp-deadline">{expired ? 'The New Year resolution offer has ended.' : 'This special price expires January 16, 2027.'}</p>
 
           <p className="sp-p" style={{ marginTop: 34 }}>
             You can spend another year making the same resolutions about becoming a better man.
@@ -1390,7 +1410,7 @@ export default function Guide({ serverNow }) {
           <div className="sp-cta-row">
             <Cta label={`GET YOUR COPY NOW \u00B7 ${PRICE}`} />
           </div>
-          <p className="sp-reassurance">PDF eBook &middot; Instant access &middot; Secure checkout</p>
+          <p className="sp-reassurance">PDF eBook &middot; One-time payment &middot; Instant access &middot; Secure checkout</p>
           <TrustRow />
 
           <h3 className="sp-h3" style={{ marginTop: 56 }}>P.S.</h3>
@@ -1421,7 +1441,7 @@ export default function Guide({ serverNow }) {
             Get DESIRED MAN today for {PRICE}. Your FREE 7-Day Full of Yourself Challenge is
             included.
           </p>
-          <p className="sp-deadline">{expired ? 'The December launch offer has ended.' : 'Special price expires December 31, 2026.'}</p>
+          <p className="sp-deadline">{expired ? 'The New Year resolution offer has ended.' : 'Special price expires January 16, 2027.'}</p>
           <div className="sp-cta-row">
             <Cta label="GET DESIRED MAN NOW" />
           </div>
