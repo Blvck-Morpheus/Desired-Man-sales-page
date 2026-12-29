@@ -11,11 +11,11 @@ const OFFER_IMG = '/Desired%20Man%20Book%20and%20Tablet%20Mockup.png';
 const BOOK_TITLE = 'DESIRED MAN';
 const BOOK_SUBTITLE = 'How To Become The Man Who Gets More Out of Women While Doing Less.';
 const LAUNCH_DEADLINE = new Date('2027-01-17T00:00:00+01:00').getTime();
-const LAUNCH_PRICE = '₦10,499.5';
-const REGULAR_PRICE = '₦20,999';
+const LAUNCH_PRICE = '₦10,500';
+const REGULAR_PRICE = '₦21,000';
 const SAVINGS = '50%';
-const LAUNCH_PRICE_VALUE = 10499.5;
-const REGULAR_PRICE_VALUE = 20999;
+const LAUNCH_PRICE_VALUE = 10500;
+const REGULAR_PRICE_VALUE = 21000;
 
 const pixelScript = `!function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -223,7 +223,7 @@ export default function BetterSexLetter({ serverNow }) {
         <title>Desired Man | An Open Letter To Every Christian Man</title>
         <meta
           name="description"
-          content="An open letter to every Christian man who wants to have better sex without paying dearly for it."
+          content="An open letter to every Christian man who wants to have better sex this new year without paying dearly for it."
         />
         <noscript>
           <img
@@ -260,7 +260,8 @@ export default function BetterSexLetter({ serverNow }) {
 
         <h1>
           AN OPEN LETTER TO EVERY <span className="ol-red">CHRISTIAN MAN</span> WHO WANTS TO HAVE{' '}
-          <span className="ol-underlined">BETTER SEX</span> WITHOUT <span className="ol-blue">PAYING</span> DEARLY FOR IT.
+          <span className="ol-underlined">BETTER SEX</span> <span className="ol-gold">THIS NEW YEAR</span> WITHOUT{' '}
+          <span className="ol-blue">PAYING</span> DEARLY FOR IT.
         </h1>
 
         <p className="ol-hero-copy">
@@ -703,9 +704,9 @@ export default function BetterSexLetter({ serverNow }) {
             <div className="ol-wrap ol-letter">
               <p className="ol-kicker ol-kicker-light">New Year deadline</p>
               <h2>THIS NEW YEAR RESOLUTION OFFER ENDS JANUARY 16TH!</h2>
-              <p>Right now, you can get your copy of <strong>DESIRED MAN for a one-time payment of ₦10,499.5.</strong></p>
+              <p>Right now, you can get your copy of <strong>DESIRED MAN for a one-time payment of ₦10,500.</strong></p>
               <p>But this is a special New Year resolution package, and the 50% discount closes on my birthday, January 16th.</p>
-              <p>From <strong>January 17th, 2027</strong>, the price goes up to <strong>₦20,999</strong>.</p>
+              <p>From <strong>January 17th, 2027</strong>, the price goes up to <strong>₦21,000</strong>.</p>
               <p>That means you have until January 16th to get DESIRED MAN at the New Year resolution price and save <strong>50%</strong>.</p>
               <p>After that, the New Year offer is gone.</p>
               <p>So if you&apos;ve been thinking about understanding your sexual desirability, developing yourself and learning how to build relationships where desire and investment go both ways, this is the time to get started.</p>
@@ -724,7 +725,7 @@ export default function BetterSexLetter({ serverNow }) {
               <p>And yet, none of these things can guarantee genuine sexual desire.</p>
               <p>Now imagine having a better understanding of what contributes to your sexual desirability and how to develop yourself in that area.</p>
               <p>That&apos;s what DESIRED MAN is designed to help you explore.</p>
-              {!expired && <p>The price from January 17th, 2027 will be <strong>₦20,999</strong>.</p>}
+              {!expired && <p>The price from January 17th, 2027 will be <strong>₦21,000</strong>.</p>}
               {!expired && <p>But because we&apos;re currently offering it as a New Year resolution package, you can get the complete guide, together with the <strong>7-Day Full of Yourself Challenge</strong>, for just:</p>}
               {expired && <p>The New Year resolution offer has ended, but you can still get the complete guide, together with the <strong>7-Day Full of Yourself Challenge</strong>, for:</p>}
             </div>
@@ -741,10 +742,10 @@ export default function BetterSexLetter({ serverNow }) {
             <div className="ol-letter">
               {!expired && <p>That&apos;s a saving of <strong>50%</strong>.</p>}
               {!expired && <p>And remember, this New Year resolution price is only available until January 16th, 2027.</p>}
-              {!expired && <p>From January 17th, the price becomes ₦20,999.</p>}
+              {!expired && <p>From January 17th, the price becomes ₦21,000.</p>}
               <p>You also get my <strong>10-Day Put It Into Practice Guarantee</strong>, so you have the opportunity to apply what you&apos;ve learned and request a refund if you meet the stated conditions and aren&apos;t satisfied.</p>
-              {!expired && <p className="ol-strong-line">You can spend ₦10,499.5 today to start understanding something that could change how you approach your sexual desirability.</p>}
-              {expired && <p className="ol-strong-line">You can invest ₦20,999 today to start understanding something that could change how you approach your sexual desirability.</p>}
+              {!expired && <p className="ol-strong-line">You can spend ₦10,500 today to start understanding something that could change how you approach your sexual desirability.</p>}
+              {expired && <p className="ol-strong-line">You can invest ₦21,000 today to start understanding something that could change how you approach your sexual desirability.</p>}
               <p>The decision is yours.</p>
             </div>
 
@@ -803,7 +804,7 @@ export default function BetterSexLetter({ serverNow }) {
             <p>That&apos;s what DESIRED MAN is about.</p>
             <p>For just <strong>{currentPrice}</strong>, you get the practical guide, the 7-Day Full of Yourself Challenge and the protection of the 10-Day Put It Into Practice Guarantee.</p>
             {!expired && <p>But remember, this New Year resolution offer ends on <strong>January 16th, 2027</strong>.</p>}
-            {!expired && <p>On January 17th, the price becomes ₦20,999.</p>}
+            {!expired && <p>On January 17th, the price becomes ₦21,000.</p>}
             <p>Don&apos;t keep postponing something you&apos;ve been meaning to understand.</p>
             <div className="ol-inline-cta">
               <Cta trackingLabel="ClosingCTA" />
@@ -813,7 +814,7 @@ export default function BetterSexLetter({ serverNow }) {
 
         <section className="ol-section ol-white ol-ps-section">
           <div className="ol-wrap ol-letter">
-            {!expired && <p><strong>P.S.</strong> Remember, DESIRED MAN is currently available for just <strong>₦10,499.5</strong>. From January 17th, 2027, the price increases to ₦20,999. Get your copy before the New Year resolution offer expires on January 16th and save 50%.</p>}
+            {!expired && <p><strong>P.S.</strong> Remember, DESIRED MAN is currently available for just <strong>₦10,500</strong>. From January 17th, 2027, the price increases to ₦21,000. Get your copy before the New Year resolution offer expires on January 16th and save 50%.</p>}
             {expired && <p><strong>P.S.</strong> The New Year resolution offer has ended, but you can still get DESIRED MAN today together with the 7-Day Full of Yourself Challenge.</p>}
             <p><strong>P.P.S.</strong> Still unsure? You&apos;re covered by my <strong>10-Day Put It Into Practice Guarantee</strong>. Complete the 7-Day Full of Yourself Challenge, genuinely apply the principles and, if you don&apos;t experience tangible benefits, you have until the end of the 10-day period to request a refund under the guarantee terms.</p>
             <p><strong>Click here to get DESIRED MAN for {currentPrice}{!expired && ' before the New Year offer expires'}.</strong></p>
@@ -839,7 +840,7 @@ export default function BetterSexLetter({ serverNow }) {
             {!expired && <span>Save {SAVINGS}</span>}
             <small>DESIRED MAN{!expired && ` · ends in ${countdownText}`}</small>
           </div>
-          <Cta className="ol-sticky-btn" trackingLabel="StickyCTA" />
+          <Cta label="GET DESIRED MAN" className="ol-sticky-btn" trackingLabel="StickyCTA" />
         </div>
       )}
 

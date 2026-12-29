@@ -1471,6 +1471,10 @@ body:has(.ol-page) {
   color: #2475d1;
 }
 
+.ol-gold {
+  color: #d97706;
+}
+
 .ol-dealbar {
   flex-wrap: nowrap;
   min-height: 52px;
@@ -1835,5 +1839,91 @@ body:has(.ol-page) {
     display: block;
     width: max-content;
     margin: 10px auto 0;
+  }
+}
+
+/* Two-row sticky offer bar on small screens so every detail remains visible */
+@media (max-width: 520px) {
+  .ol-stickybar {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .ol-sticky-price {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: center;
+    align-items: baseline;
+    column-gap: 8px;
+    width: 100%;
+    max-width: none;
+  }
+
+  .ol-sticky-price strong {
+    font-size: 1.1rem;
+    letter-spacing: -0.025em;
+  }
+
+  .ol-sticky-price s {
+    display: inline;
+    font-size: 0.78rem;
+  }
+
+  .ol-sticky-price > span {
+    display: inline;
+    font-size: 0.7rem;
+  }
+
+  .ol-sticky-price small {
+    grid-column: 1 / -1;
+    max-width: none;
+    overflow: visible;
+    text-align: center;
+    text-overflow: clip;
+    white-space: normal;
+    font-size: 0.62rem;
+    line-height: 1.2;
+  }
+
+  .ol-sticky-btn {
+    width: 100%;
+    max-width: none;
+    min-height: 46px;
+    padding: 11px 12px;
+    font-size: 0.84rem;
+    white-space: nowrap;
+  }
+
+  .ol-whatsapp {
+    bottom: 126px;
+  }
+
+  .ol-footer {
+    padding-bottom: 126px;
+  }
+}
+
+@media (max-width: 350px) {
+  .ol-sticky-price strong {
+    font-size: 1rem;
+  }
+
+  .ol-sticky-price s {
+    font-size: 0.72rem;
+  }
+
+  .ol-sticky-price > span {
+    font-size: 0.64rem;
+  }
+
+  .ol-sticky-price small {
+    font-size: 0.56rem;
+  }
+
+  .ol-sticky-btn {
+    font-size: 0.78rem;
   }
 }
