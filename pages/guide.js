@@ -5,8 +5,12 @@ import { useEffect, useRef, useState } from 'react';
 const PIXEL_ID = '1421327899890186';
 const NESTUGE_URL = 'https://nestuge.com/desiredman';
 const WHATSAPP_URL = 'https://wa.me/2349162379782?text=' + encodeURIComponent('Hi, I just read the Desired Man page and I have a question');
-const PRICE = '\u20A66,999';
-const REF_PRICE = '\u20A616,999';
+const LAUNCH_PRICE = '\u20A610,999';
+const REGULAR_PRICE = '\u20A625,000';
+const SAVINGS = '\u20A614,001';
+const LAUNCH_PRICE_VALUE = 10999;
+const REGULAR_PRICE_VALUE = 25000;
+const LAUNCH_DEADLINE = new Date('2027-01-01T00:00:00+01:00').getTime();
 const BOOK_TITLE = 'DESIRED MAN';
 const HEADLINE = '7 DEADLY REASONS WHY MEN LOSE HEAVILY WITH WOMEN, AND HOW TO BECOME THE MAN SHE DOESN\u2019T WANT TO LOSE.';
 const PROMISE = 'Uncover what you\u2019ve been missing about women, attraction and the kind of man who gets more affection, respect and consideration without constantly having to prove his worth, overgive or sacrifice himself to keep her interested.';
@@ -15,7 +19,6 @@ const PRODUCT = {
   content_ids: ['ebook-desired-man'],
   content_name: 'DESIRED MAN — How To Become The Man Who Gets More Out Of Her While Doing Less',
   content_type: 'product',
-  value: 6999,
   currency: 'NGN'
 };
 
@@ -29,6 +32,33 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '${PIXEL_ID}');
 fbq('track', 'PageView');`;
+
+function getCountdownState(now) {
+  const diff = Math.max(0, LAUNCH_DEADLINE - now);
+  return {
+    expired: diff === 0,
+    days: Math.floor(diff / 86400000),
+    hours: Math.floor((diff % 86400000) / 3600000),
+    minutes: Math.floor((diff % 3600000) / 60000),
+    seconds: Math.floor((diff % 60000) / 1000)
+  };
+}
+
+function useLaunchCountdown(serverNow) {
+  const [countdown, setCountdown] = useState(() => getCountdownState(serverNow || Date.now()));
+
+  useEffect(() => {
+    function update() {
+      setCountdown(getCountdownState(Date.now()));
+    }
+
+    update();
+    const timer = setInterval(update, 1000);
+    return () => clearInterval(timer);
+  }, []);
+
+  return countdown;
+}
 
 const HERO_IMG = '/Desired%20Man%20Luxury%20Book%20Mockup.png';
 const INTRO_IMG = '/Desired%20Man_%20Luxury%20Relationship%20Guide%20Mockup.png';
@@ -167,7 +197,13 @@ const FAQ = [
   }
 ];
 
-export default function Guide() {
+export default function Guide({ serverNow }) {
+  const countdown = useLaunchCountdown(serverNow);
+  const expired = countdown.expired;
+  const PRICE = expired ? REGULAR_PRICE : LAUNCH_PRICE;
+  const REF_PRICE = REGULAR_PRICE;
+  const priceValue = expired ? REGULAR_PRICE_VALUE : LAUNCH_PRICE_VALUE;
+  const product = { ...PRODUCT, value: priceValue };
   const [nestugeUrl, setNestugeUrl] = useState('');
   const [showSticky, setShowSticky] = useState(false);
   const finalCtaRef = useRef(null);
@@ -208,19 +244,19 @@ export default function Guide() {
     const fire = setInterval(() => {
       attempts += 1;
       if (window.fbq) {
-        window.fbq('track', 'ViewContent', PRODUCT);
+        window.fbq('track', 'ViewContent', product);
         clearInterval(fire);
       } else if (attempts > 20) {
         clearInterval(fire);
       }
     }, 250);
     return () => clearInterval(fire);
-  }, []);
+  }, [priceValue]);
 
   function trackCheckout(label) {
     if (typeof window !== 'undefined' && window.fbq) {
       window.fbq('trackCustom', label);
-      window.fbq('track', 'InitiateCheckout', PRODUCT);
+      window.fbq('track', 'InitiateCheckout', product);
     }
   }
 
@@ -275,11 +311,14 @@ export default function Guide() {
         {pixelScript}
       </Script>
 
-      <a href="/" className="sp-brand" style={{ textDecoration: 'none' }}>Desired Man</a>
+      <a href="/" className="sp-brand" style={{ textDecoration: 'none' }}>
+        <img src="/favicon.jpg" alt="Desired Man logo" className="sp-brand-logo" />
+        <span>Desired Man</span>
+      </a>
 
       <div className="sp-alertbar">
         <span className="sp-alert-dot" aria-hidden="true"></span>
-        Read this before you spend any kobo this Christmas.
+        {expired ? 'Read this before you spend another year paying for attention.' : 'Read this before you make another New Year resolution about becoming a better man.'}
       </div>
 
       {/* ================= HERO ================= */}
@@ -317,7 +356,7 @@ export default function Guide() {
               <p className="sp-book-title">{BOOK_TITLE}</p>
               <p className="sp-book-subtitle-hero">How To Become The Man Who Gets More Out of Women While Doing Less.</p>
               <p className="sp-price">
-                <s className="sp-was">{REF_PRICE}</s> {PRICE}
+                {!expired && <s className="sp-was">{REF_PRICE}</s>} {PRICE}
               </p>
               <div className="sp-cta-row">
                 <Cta label="GET DESIRED MAN NOW" />
@@ -1116,14 +1155,24 @@ export default function Guide() {
           </p>
 
           <h3 className="sp-h3">Why now?</h3>
-          <p className="sp-p">
-            Because of the season. This is my Christmas bonus to you, a compliment of the
-            season from a brother to another brother. {REF_PRICE} slashed to {PRICE}, with the
-            7-Day Challenge included free.
-          </p>
-          <p className="sp-p">
-            And because the deadline is real. When December ends, the bonus price ends with it.
-          </p>
+          {!expired ? (
+            <>
+              <p className="sp-p">
+                Because of the season. This is my Christmas bonus to you, a compliment of the
+                season from a brother to another brother. {REF_PRICE} slashed to {PRICE}, with the
+                7-Day Challenge included free.
+              </p>
+              <p className="sp-p">
+                And because the deadline is real. When December ends, the bonus price ends with it.
+              </p>
+            </>
+          ) : (
+            <p className="sp-p">
+              The December launch offer has ended, but the real cost is still another year of
+              repeating the same pattern. DESIRED MAN is now available at its regular price of {PRICE},
+              with the 7-Day Challenge included.
+            </p>
+          )}
           <p className="sp-p">
             But more than that: because another year of the same pattern is the most expensive
             option on this page. You have already paid for it in time, money and self-respect.
@@ -1156,12 +1205,20 @@ export default function Guide() {
           </p>
           <p className="sp-p">Get the complete guide and your FREE 7-Day Full of Yourself Challenge.</p>
 
-          <p className="sp-price" style={{ marginBottom: 6 }}>
-            <s className="sp-was">Regular price: {REF_PRICE}</s>
-          </p>
+          {!expired && (
+            <p className="sp-price" style={{ marginBottom: 6 }}>
+              <s className="sp-was">Regular price: {REF_PRICE}</s>
+            </p>
+          )}
           <p className="sp-price sp-price-big" style={{ marginTop: 0 }}>{PRICE}</p>
-          <p className="sp-save">XMAS BONUS &middot; YOU SAVE &#8358;10,000</p>
-          <p className="sp-xmas-note">A compliment of the season, from a brother to another brother.</p>
+          {!expired ? (
+            <>
+              <p className="sp-save">XMAS BONUS &middot; YOU SAVE {SAVINGS}</p>
+              <p className="sp-xmas-note">A compliment of the season, from a brother to another brother.</p>
+            </>
+          ) : (
+            <p className="sp-save">LAUNCH OFFER ENDED DECEMBER 31, 2026</p>
+          )}
 
           <div className="sp-vtable">
             <div className="sp-vtable-head">
@@ -1193,12 +1250,12 @@ export default function Guide() {
           <p className="sp-p sp-strong" style={{ textAlign: 'center' }}>One payment. Instant access. No subscription.</p>
 
           <div className="sp-cta-row">
-            <Cta label={`GET DESIRED MAN FOR \u20A66,999`} />
+            <Cta label={`GET DESIRED MAN FOR ${PRICE}`} />
           </div>
           <p className="sp-reassurance">PDF eBook &middot; Instant download &middot; Secure checkout</p>
           <TrustRow />
 
-          <p className="sp-deadline">This special price expires December 31, 2026.</p>
+          <p className="sp-deadline">{expired ? 'The December launch offer has ended.' : 'This special price expires December 31, 2026.'}</p>
 
           <p className="sp-p" style={{ marginTop: 34 }}>
             You can spend another year making the same resolutions about becoming a better man.
@@ -1331,7 +1388,7 @@ export default function Guide() {
             Challenge.
           </p>
           <div className="sp-cta-row">
-            <Cta label={`GET YOUR COPY NOW \u00B7 \u20A66,999`} />
+            <Cta label={`GET YOUR COPY NOW \u00B7 ${PRICE}`} />
           </div>
           <p className="sp-reassurance">PDF eBook &middot; Instant access &middot; Secure checkout</p>
           <TrustRow />
@@ -1364,7 +1421,7 @@ export default function Guide() {
             Get DESIRED MAN today for {PRICE}. Your FREE 7-Day Full of Yourself Challenge is
             included.
           </p>
-          <p className="sp-deadline">Special price expires December 31, 2026.</p>
+          <p className="sp-deadline">{expired ? 'The December launch offer has ended.' : 'Special price expires December 31, 2026.'}</p>
           <div className="sp-cta-row">
             <Cta label="GET DESIRED MAN NOW" />
           </div>
@@ -1415,4 +1472,12 @@ export default function Guide() {
       )}
     </div>
   );
+}
+
+export async function getServerSideProps() {
+  return {
+    props: {
+      serverNow: Date.now()
+    }
+  };
 }

@@ -204,6 +204,9 @@ body:has(.sp-page) {
   top: 18px;
   left: 20px;
   z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.3em;
@@ -211,8 +214,16 @@ body:has(.sp-page) {
   color: var(--sp-gold);
   text-decoration: none;
   background: rgba(8, 8, 8, 0.82);
-  padding: 8px 14px;
+  padding: 7px 14px 7px 8px;
   backdrop-filter: blur(8px);
+}
+
+.sp-brand-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
 }
 
 .sp-h2 {
